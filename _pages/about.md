@@ -2,16 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='https://www.ua.edu/'>The University of Alabama</a> · Psychology, Anthropology & Religious Studies · Tuscaloosa, AL
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Tuscaloosa, AL</p>
+    <p>Randall Research Scholars Program</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +26,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am an undergraduate researcher at The University of Alabama studying Psychology, Anthropology (health professions track), and Religious Studies. My work sits at the intersection of social science, clinical care, and legal advocacy—examining immigrant healthcare utilization, social networks, group trust, and minority legal prejudice.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+This site is a space for **science communication as public advocacy**: translating dense academic theory and empirical research into clear, practical, take-home-with-you takeaways. Every essay, book review, and research note follows a progressive structure so you can read at whatever depth you need—starting with the practical takeaway, then stepping down into the underlying mechanism, critical limits, and full source citations.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Beyond coursework and lab research, I am preparing for a joint J.D./M.S.W. pathway focused on trauma-informed clinical practice and systemic legal advocacy for immigrant communities. Browse my latest posts below, or check the repositories for citations and project notes.
