@@ -98,10 +98,12 @@ jobs:
           bundle exec jekyll build
       - name: Purge unused CSS 🧹
         run: npx purgecss -c purgecss.config.js
-      - name: Append global two-accent CSS 🎨
+      - name: Polish ribbon, teal headers, and brand mark 🎨
         run: |
           python3 - <<'PY'
           from pathlib import Path
+          import re
+
           css = """
           /* Global two-accent system: burnt sienna/orange (site chrome) + teal (page elements) */
           :root {
@@ -109,6 +111,7 @@ jobs:
             --site-ribbon-text: #ffffff;
             --site-accent-site: #c85a17;
             --site-accent-page: #1f6f78;
+            --site-accent-active-line: #5eead4;
             --site-accent-ring: rgba(31, 111, 120, 0.28);
             --global-theme-color: var(--site-accent-page);
           }
@@ -118,19 +121,56 @@ jobs:
             --site-ribbon-text: #ffffff;
             --site-accent-site: #f08a4b;
             --site-accent-page: #4db6ac;
+            --site-accent-active-line: #99f6e4;
             --site-accent-ring: rgba(77, 182, 172, 0.35);
           }
+
+          /* Crisp white ribbon chrome + icons */
+          .navbar,
           .navbar.fixed-top,
           .site-ribbon {
-            background-color: var(--site-ribbon-bg);
-            color: var(--site-ribbon-text);
+            background-color: var(--site-ribbon-bg) !important;
+            color: var(--site-ribbon-text) !important;
           }
-          .navbar.fixed-top a,
-          .navbar.fixed-top .navbar-brand,
-          .navbar.fixed-top .nav-link,
-          .site-ribbon a {
-            color: var(--site-ribbon-text);
+          .navbar a,
+          .navbar .nav-link,
+          .navbar .navbar-brand,
+          .navbar .navbar-toggler,
+          .navbar i,
+          .navbar svg,
+          .site-ribbon a,
+          #search-toggle,
+          #light-toggle {
+            color: var(--site-ribbon-text) !important;
           }
+
+          /* Teal underline on selected / active page */
+          .navbar .nav-item.active > .nav-link,
+          .navbar .nav-link.active,
+          .navbar .nav-link[aria-current="page"] {
+            color: var(--site-ribbon-text) !important;
+            border-bottom: 2px solid var(--site-accent-active-line);
+            padding-bottom: 0.25rem;
+          }
+
+          /* Top-left brand mark */
+          .navbar .site-brand-mark {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            white-space: nowrap;
+            text-decoration: none;
+          }
+
+          /* Name & matching display headers in teal */
+          h1.post-title,
+          .post-header h1,
+          .post .header-bar h1 {
+            color: var(--site-accent-page) !important;
+          }
+
           footer,
           .site-footer {
             border-top: 2px solid var(--site-accent-site);
@@ -143,10 +183,30 @@ jobs:
             box-shadow: 0 0 0 4px var(--site-accent-ring);
           }
           """
-          for p in Path("_site/assets/css").glob("*.css"):
+
+          marker_start = "/* Global two-accent system:"
+          for p in Path("_site/assets/css").rglob("*.css"):
               existing = p.read_text(encoding="utf-8", errors="ignore")
-              if "--site-ribbon-bg" not in existing:
-                  p.write_text(existing + "\n" + css, encoding="utf-8")
+              base = existing.split(marker_start)[0].rstrip() if marker_start in existing else existing.rstrip()
+              p.write_text(base + "\n" + css.strip() + "\n", encoding="utf-8")
+
+          brand_html = (
+              '<a class="navbar-brand site-brand-mark mr-auto" href="/">'
+              '<i class="fa-solid fa-compass" aria-hidden="true"></i>'
+              '<span>Fieldnotes &amp; Commons</span></a>'
+          )
+          for html_file in Path("_site").rglob("*.html"):
+              text = html_file.read_text(encoding="utf-8", errors="ignore")
+              if "site-brand-mark" in text:
+                  continue
+              updated, count = re.subn(
+                  r'(<nav\b[^>]*class="[^"]*navbar[^"]*"[^>]*>\s*<div\b[^>]*class="[^"]*container[^"]*"[^>]*>)',
+                  r'\1\n' + brand_html,
+                  text,
+                  count=1,
+              )
+              if count:
+                  html_file.write_text(updated, encoding="utf-8")
           PY
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
