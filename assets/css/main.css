@@ -313,6 +313,35 @@ main blockquote {
   font-size: 0.92rem !important;
   color: var(--global-text-color-light) !important;
 }
+/* BOOKSHELF-CRAFT-V2 */
+.bookshelf .ribbon,
+.book-ribbon,
+[class*="ribbon"] {
+  background-color: rgba(31, 111, 120, 0.92) !important;
+  color: #ffffff !important;
+  letter-spacing: 0.08em !important;
+  font-size: 0.68rem !important;
+  font-weight: 600 !important;
+}
+.bookshelf figure,
+.book-card,
+.bookshelf .card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease !important;
+}
+.bookshelf figure:hover,
+.book-card:hover,
+.bookshelf .card:hover {
+  transform: translateY(-4px) !important;
+}
+.bookshelf figure img,
+.book-card img {
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14) !important;
+}
+h2.year {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 0.75rem !important;
+}
 .publications .abbr .badge,
 .badge.badge-pill {
   background-color: var(--site-accent-page) !important;
