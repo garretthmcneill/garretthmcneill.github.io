@@ -5031,6 +5031,22 @@ href*="cv"] {
             background-color: var(--site-accent-page) !important;
             color: #ffffff !important;
           }
+          /* BLOG-CARD-TYPE-CAP */
+          .post-list h1,
+          .post-list h2,
+          .post-list h3,
+          .post-list .post-title,
+          .post-list .post-title a {
+            font-size: clamp(1.35rem, 1.8vw, 1.65rem) !important;
+            line-height: 1.28 !important;
+            letter-spacing: -0.015em !important;
+          }
+          .post-list .post-meta,
+          .post-list .post-summary,
+          .post-list p {
+            font-size: 1rem !important;
+            line-height: 1.55 !important;
+          }
           /* SOCIAL-STRIP-FIX */
           .social,
           .contact-icons,
