@@ -715,6 +715,50 @@ jobs:
             transform: translateY(-2px) !important;
             box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09) !important;
           }
+          /* SEARCH-MODAL-POLISH */
+          header .search-shortcut,
+          header .kbd,
+          header kbd,
+          nav .search-shortcut,
+          nav .kbd,
+          nav kbd,
+          .search-toggle .shortcut,
+          button[aria-label*="Search"] .shortcut,
+          button[aria-label*="search"] kbd {
+            display: none !important;
+          }
+          ninja-keys {
+            --ninja-accent-color: #1f6f78 !important;
+            --ninja-selected-background: rgba(31, 111, 120, 0.12) !important;
+            --ninja-font-family: inherit !important;
+            --ninja-backdrop-filter: blur(2px) !important;
+            --ninja-z-index: 2000 !important;
+          }
+          ninja-keys::part(modal),
+          .ninja-modal,
+          ninja-keys .modal {
+            max-width: 680px !important;
+            width: min(92vw, 680px) !important;
+            border-radius: 10px !important;
+            overflow-x: hidden !important;
+          }
+          ninja-keys .ninja-actions,
+          ninja-keys .actions-list {
+            overflow-x: hidden !important;
+            max-height: 58vh !important;
+          }
+          ninja-keys .ninja-action.selected,
+          ninja-keys .selected {
+            border-left: 3px solid #1f6f78 !important;
+            color: #1f6f78 !important;
+            font-weight: 600 !important;
+          }
+          ninja-keys .ninja-footer,
+          ninja-keys .modal-footer {
+            gap: 0.75rem !important;
+            font-size: 0.8rem !important;
+            flex-wrap: wrap !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
