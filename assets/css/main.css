@@ -433,6 +433,30 @@ button[onclick*="print"] {
 .cv ul {
   margin-bottom: 0.25rem !important;
 }
+/* REPOS-POLISH */
+.repositories h2 {
+  color: var(--site-accent-page) !important;
+  border-bottom: 1px solid rgba(31, 111, 120, 0.22) !important;
+  padding-bottom: 0.35rem !important;
+  margin: 1.5rem 0 1rem !important;
+  font-weight: 600 !important;
+  font-size: 1.35rem !important;
+  text-transform: lowercase !important;
+}
+.repositories .repo {
+  margin-bottom: 1rem !important;
+}
+.repositories .repo img,
+.repositories .repo a > img {
+  border-radius: 8px !important;
+  border-left: 3px solid var(--site-accent-page) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05) !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+.repositories .repo a:hover > img {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09) !important;
+}
 .publications .abbr .badge,
 .badge.badge-pill {
   background-color: var(--site-accent-page) !important;
