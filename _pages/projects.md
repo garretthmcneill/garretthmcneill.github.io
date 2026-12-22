@@ -6,7 +6,7 @@ description: Research initiatives, policy briefs, and public-advocacy tools acro
 nav: true
 nav_order: 3
 display_categories: [research, policy, tools]
-horizontal: false
+horizontal: true
 ---
 
 <!-- pages/projects.md -->
