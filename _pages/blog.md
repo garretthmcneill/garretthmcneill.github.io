@@ -148,4 +148,8 @@ pagination:
               <img class="card-img" src="{{ post.thumbnail | relative_url }}" alt="{{ post.title }}">
             </div>
           </div>
-        {% endif
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</div>
