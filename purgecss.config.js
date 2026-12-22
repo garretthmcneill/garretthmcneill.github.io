@@ -1,4 +1,5 @@
 module.exports = {
+  safelist: { standard: ['hero-cta-row', 'btn-row', 'theorise-polish'] },
   content: ["_site/**/*.html", "_site/**/*.js"],
   css: ["_site/assets/css/*.css"],
   output: "_site/assets/css/",
