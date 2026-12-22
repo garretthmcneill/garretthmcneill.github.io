@@ -9,6 +9,10 @@ display_categories: [research, policy, tools]
 horizontal: true
 ---
 
+> If you want to understand something, try to change it.
+> — Kurt Lewin
+
+
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
