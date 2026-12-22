@@ -257,3 +257,5 @@ pagination:
     {% endfor %}
   </ul>
 </div>
+
+<p class="small text-muted">Subscribe via <a href="/feed.xml">RSS feed</a> for new essays and fieldnotes.</p>
