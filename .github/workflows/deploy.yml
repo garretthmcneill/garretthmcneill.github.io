@@ -969,6 +969,18 @@ hero-btn-outline:          # STRIP-CTRL-K-HTML
               if new_txt != txt:
                   html_path.write_text(new_txt, encoding="utf-8")
 hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
+          /* BOOKSHELF-RIBBON-HARD-OVERRIDE */
+          .bookshelf figure > div:last-child,
+          .bookshelf figure > span:last-child,
+          .bookshelf .book figure > *:not(img):not(a),
+          .bookshelf [class*="ribbon"],
+          .bookshelf [class*="status"],
+          .bookshelf [class*="badge"] {
+            background: #7c351e !important;
+            background-color: #7c351e !important;
+            color: #f6c453 !important;
+            border-color: #7c351e !important;
+          }
           /* SITE-TYPE-BALANCE */
           :root {
             --site-accent-page: #b87f14 !important;
@@ -2594,6 +2606,18 @@ hero-btn-outline:          # STRIP-CTRL-K-HTML
               if new_txt != txt:
                   html_path.write_text(new_txt, encoding="utf-8")
 hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
+          /* BOOKSHELF-RIBBON-HARD-OVERRIDE */
+          .bookshelf figure > div:last-child,
+          .bookshelf figure > span:last-child,
+          .bookshelf .book figure > *:not(img):not(a),
+          .bookshelf [class*="ribbon"],
+          .bookshelf [class*="status"],
+          .bookshelf [class*="badge"] {
+            background: #7c351e !important;
+            background-color: #7c351e !important;
+            color: #f6c453 !important;
+            border-color: #7c351e !important;
+          }
           /* SITE-TYPE-BALANCE */
           :root {
             --site-accent-page: #b87f14 !important;
@@ -5422,6 +5446,18 @@ ht: 700 !important;
             color: #5c534a !important;
             font-size: 0.95rem !important;
             margin-top: 0.5rem !important;
+          }
+          /* BOOKSHELF-RIBBON-HARD-OVERRIDE */
+          .bookshelf figure > div:last-child,
+          .bookshelf figure > span:last-child,
+          .bookshelf .book figure > *:not(img):not(a),
+          .bookshelf [class*="ribbon"],
+          .bookshelf [class*="status"],
+          .bookshelf [class*="badge"] {
+            background: #7c351e !important;
+            background-color: #7c351e !important;
+            color: #f6c453 !important;
+            border-color: #7c351e !important;
           }
           /* SITE-TYPE-BALANCE */
           :root {
