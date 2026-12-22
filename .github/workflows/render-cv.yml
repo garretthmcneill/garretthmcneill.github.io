@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   rendercv:
@@ -56,11 +56,3 @@ jobs:
         with:
           name: RenderCV Output
           path: assets/rendercv/rendercv_output
-
-      - name: Push the changes
-        run: |
-          git config --global user.name "${{ github.actor }}"
-          git config --global user.email "${{ github.actor }}@users.noreply.github.com"
-          git add -A
-          git commit -m "chore: render the latest CV" || echo "No changes to commit"
-          git push
