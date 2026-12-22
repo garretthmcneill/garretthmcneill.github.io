@@ -16,6 +16,80 @@ pagination:
     after: 3 # The number of links after the current page
 ---
 
+<style>
+  .post .header-bar {
+    border-left: 3px solid var(--global-theme-color, #2563eb);
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+  }
+  .post .header-bar h1 {
+    margin-bottom: 0.25rem;
+    letter-spacing: -0.02em;
+  }
+  .post .header-bar h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--global-text-color-light, #6b7280);
+    margin: 0;
+  }
+  .post .tag-category-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+  }
+  .post .tag-category-list li {
+    list-style: none;
+  }
+  .post .tag-category-list li > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.25rem 0.65rem;
+    border: 1px solid var(--global-divider-color, #e5e7eb);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+  .post .tag-category-list li > a:hover {
+    border-color: var(--global-theme-color, #2563eb);
+  }
+  .post .tag-category-list p {
+    display: none;
+  }
+  .post .post-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0;
+    display: grid;
+    gap: 0.9rem;
+  }
+  .post .post-list > li {
+    border: 1px solid var(--global-divider-color, #e5e7eb);
+    border-radius: 10px;
+    padding: 1.15rem 1.35rem;
+    background: var(--global-card-bg-color, var(--global-bg-color));
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .post .post-list > li:hover {
+    transform: translateY(-1px);
+    border-color: var(--global-theme-color, #2563eb);
+  }
+  .post .post-list h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.15rem;
+  }
+  .post .post-meta {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light, #6b7280);
+    margin-bottom: 0;
+  }
+  .post .post-list .card-img {
+    border-radius: 8px;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+  }
+</style>
 <div class="post">
 
   {% assign blog_name_size = site.blog_name | size %}
