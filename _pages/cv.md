@@ -151,7 +151,7 @@ nav_order: 5
       <div class="font-weight-bold">Tuscaloosa Premier 1,000 (TP1K) <span class="font-weight-normal">· <em>Spring 2026–present</em></span></div>
       <div><em>Board Member · Incoming Co-Director</em></div>
       <ul class="mt-2 mb-0">
-        <li>Help lead a student giving circle where members pool gifts and vote on local nonprofit grants. Contributed to deliberation behind the inaugural &#36;4,200 award to The House Tuscaloosa. Represented TP1K in the SGA-led United Way campaign (&#36;25,000 in five days).</li>
+        <li>Help lead a student giving circle where members pool gifts and vote on local nonprofit grants. Contributed to deliberation behind the inaugural USD 4,200 award to The House Tuscaloosa. Represented TP1K in the SGA-led United Way campaign (USD 25,000 in five days).</li>
       </ul>
     </li>
     <li class="list-group-item">
