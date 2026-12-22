@@ -432,6 +432,17 @@ input#bibsearch:focus,
   font-weight: 600 !important;
   letter-spacing: 0.04em !important;
 }
+
+/* Broader override for al_folio_core project category headers */
+.projects h2,
+.projects h2.category {
+  text-align: left !important;
+  color: var(--site-accent-page) !important;
+  border-bottom: 1px solid rgba(31, 111, 120, 0.28) !important;
+  font-weight: 600 !important;
+  padding-bottom: 0.35rem !important;
+  margin-top: 2rem !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
