@@ -331,6 +331,51 @@ jobs:
             border-radius: 8px !important;
             box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08) !important;
           }
+          /* BLOG-PAGE-POLISH */
+          .header-bar {
+            border-left: none !important;
+            border-bottom: 1px solid rgba(31, 111, 120, 0.2) !important;
+            padding: 1.25rem 0 1rem !important;
+            margin-bottom: 1.5rem !important;
+            text-align: left !important;
+          }
+          .header-bar h1 {
+            color: var(--site-accent-page) !important;
+            font-weight: 700 !important;
+            margin-bottom: 0.35rem !important;
+          }
+          .header-bar h2 {
+            color: var(--global-text-color-light) !important;
+            font-size: 1.05rem !important;
+            font-weight: 400 !important;
+          }
+          .tag-category-list {
+            border-bottom: none !important;
+            padding: 0.5rem 0 1.25rem !important;
+            margin-bottom: 0.75rem !important;
+          }
+          .tag-category-list a {
+            border: 1px solid rgba(31, 111, 120, 0.28) !important;
+            border-radius: 999px !important;
+            padding: 0.2rem 0.75rem !important;
+            font-size: 0.85rem !important;
+            color: var(--global-text-color) !important;
+            transition: all 0.15s ease !important;
+          }
+          .tag-category-list a:hover {
+            border-color: var(--site-accent-page) !important;
+            background-color: rgba(31, 111, 120, 0.08) !important;
+            color: var(--site-accent-page) !important;
+            text-decoration: none !important;
+          }
+          .post-list li {
+            margin-bottom: 1.25rem !important;
+          }
+          .post-list + p,
+          .blog-description,
+          .rss-subscribe {
+            margin-top: 1.5rem !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
