@@ -313,6 +313,16 @@ input#bibsearch:focus,
   border-color: var(--site-accent-page) !important;
   color: var(--site-accent-page) !important;
 }
+
+/* Broader override for al_folio_core bookshelf status ribbon */
+.books figcaption,
+.books figure figcaption,
+.book-cover figcaption {
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
