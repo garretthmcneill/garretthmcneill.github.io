@@ -474,6 +474,33 @@ figcaption.reading {
   color: #ffffff !important;
   border-color: var(--site-accent-site) !important;
 }
+
+/* Fix overlapping bottom social icons on the homepage */
+.social .contact-icons {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 1.25rem !important;
+}
+.social .contact-icons a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 2rem !important;
+  line-height: 1 !important;
+  width: auto !important;
+  height: auto !important;
+}
+.social .contact-icons a svg,
+.social .contact-icons a img {
+  width: 2rem !important;
+  height: 2rem !important;
+  object-fit: contain !important;
+}
+.social .contact-icons a:hover {
+  color: var(--site-accent-page) !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
