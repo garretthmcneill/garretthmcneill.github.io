@@ -251,6 +251,68 @@ main blockquote {
   margin-top: 0.5rem !important;
   margin-bottom: 1rem !important;
 }
+/* BLOG-EDITORIAL-V2 */
+.post p:first-of-type,
+.blog-intro {
+  max-width: 100% !important;
+}
+.tag-category-list {
+  text-align: left !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  gap: 0.5rem !important;
+  padding: 0.25rem 0 1.25rem !important;
+}
+.tag-category-list ul {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  gap: 0.5rem !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.tag-category-list li {
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+.tag-category-list i,
+.tag-category-list .fa-hashtag,
+.tag-category-list .fa-tag,
+.tag-category-list span.p-1 {
+  display: none !important;
+}
+.post-list li {
+  border: 1px solid rgba(31, 111, 120, 0.18) !important;
+  border-left: 3px solid var(--site-accent-page) !important;
+  border-radius: 0 8px 8px 0 !important;
+  padding: 1.25rem 1.5rem !important;
+  background: var(--global-card-bg-color, #ffffff) !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04) !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease !important;
+}
+.post-list li:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08) !important;
+  border-color: rgba(31, 111, 120, 0.45) !important;
+}
+.post-list .post-title,
+.post-list h3 a {
+  color: var(--global-text-color) !important;
+  font-weight: 700 !important;
+}
+.post-list li:hover .post-title,
+.post-list li:hover h3 a {
+  color: var(--site-accent-page) !important;
+  text-decoration: none !important;
+}
+.post-list + p {
+  margin-top: 1.75rem !important;
+  font-size: 0.92rem !important;
+  color: var(--global-text-color-light) !important;
+}
 .publications .abbr .badge,
 .badge.badge-pill {
   background-color: var(--site-accent-page) !important;
