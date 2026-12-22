@@ -214,6 +214,11 @@ h1.post-title,
 .post .header-bar h2 {
   text-align: left !important;
 }
+/* Suppress stray click focus ring on non-interactive blog headings while keeping :focus-visible */
+.post .header-bar h1:focus:not(:focus-visible),
+.post .header-bar h2:focus:not(:focus-visible) {
+  outline: none;
+}
 
 /* Tag strip & card hover cohesion */
 .tag-category-list {
