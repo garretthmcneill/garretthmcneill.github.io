@@ -11,9 +11,7 @@ related_posts: false
 
 To include a jupyter notebook in a post, you can use the following code:
 
-{% raw %}
-
-```liquid
+````liquid
 {::nomarkdown}
 {% assign jupyter_path = 'assets/jupyter/blog.ipynb' | relative_url %}
 {% capture notebook_exists %}{% file_exists assets/jupyter/blog.ipynb %}{% endcapture %}
