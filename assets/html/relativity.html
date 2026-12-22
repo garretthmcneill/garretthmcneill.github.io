@@ -6,5 +6,20 @@
       <br />
       Insert HTML document here.
     </center>
-  </body>
+  <script>
+(function () {
+  function scrubSearchHint() {
+    document.querySelectorAll('header, nav, #search-toggle, .search-toggle, [data-ninja-key]').forEach(function (root) {
+      root.querySelectorAll('kbd, .kbd, .shortcut, .search-shortcut, span').forEach(function (el) {
+        if (/^\s*ctrl\s*\+?\s*k\s*$/i.test(el.textContent || '')) {
+          el.remove();
+        }
+      });
+    });
+  }
+  scrubSearchHint();
+  new MutationObserver(scrubSearchHint).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+</body>
 </html>
