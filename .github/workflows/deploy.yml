@@ -852,6 +852,34 @@ jobs:
                   print(f"[polish] Appended CSS to {target}")
           PY
 
+      - name: Inject theorise SVG favicon
+
+        run: |
+
+          python3 -c '
+
+          import glob, re
+
+          tag = "<link rel=\"icon\" type=\"image/svg+xml\" href=\"/assets/img/favicon.svg\">"
+
+          for path in glob.glob("_site/**/*.html", recursive=True):
+
+              with open(path, "r", encoding="utf-8", errors="ignore") as f:
+
+                  html = f.read()
+
+              if "favicon.svg" not in html and "</head>" in html:
+
+                  html = re.sub(r"<link[^>]*rel=[\"'\''](?:shortcut )?icon[\"'\''][^>]*>\s*", "", html, flags=re.I)
+
+                  html = html.replace("</head>", f"  {tag}\n</head>", 1)
+
+                  with open(path, "w", encoding="utf-8") as f:
+
+                      f.write(html)
+
+          '
+
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
