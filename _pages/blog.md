@@ -18,25 +18,35 @@ pagination:
 
 <style>
   .post .header-bar {
-    border-left: 3px solid var(--global-theme-color, #2563eb);
-    padding-left: 1rem;
-    margin-bottom: 1rem;
+    border-left: 2px solid var(--global-theme-color, #9d174d);
+    padding: 0.15rem 0 0.15rem 0.95rem;
+    margin-bottom: 0.85rem;
   }
   .post .header-bar h1 {
-    margin-bottom: 0.25rem;
-    letter-spacing: -0.02em;
+    font-size: clamp(1.85rem, 3.2vw, 2.35rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    margin: 0 0 0.25rem;
   }
   .post .header-bar h2 {
-    font-size: 1rem;
+    font-size: 0.98rem;
     font-weight: 400;
     color: var(--global-text-color-light, #6b7280);
     margin: 0;
   }
+  .post > p.text-muted {
+    max-width: 66ch;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.1rem;
+  }
   .post .tag-category-list ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.45rem;
+    gap: 0.4rem;
     align-items: center;
+    margin-bottom: 1.25rem;
   }
   .post .tag-category-list li {
     list-style: none;
@@ -45,14 +55,18 @@ pagination:
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    padding: 0.25rem 0.65rem;
-    border: 1px solid var(--global-divider-color, #e5e7eb);
+    padding: 0.22rem 0.65rem;
+    border: 1px solid var(--global-divider-color, #d4d4d8);
+    background: var(--global-card-bg-color, rgba(0, 0, 0, 0.02));
+    color: var(--global-text-color-light, #52525b);
     border-radius: 999px;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease;
   }
   .post .tag-category-list li > a:hover {
-    border-color: var(--global-theme-color, #2563eb);
+    color: var(--global-theme-color, #9d174d);
+    border-color: var(--global-theme-color, #9d174d);
   }
   .post .tag-category-list p {
     display: none;
@@ -60,28 +74,43 @@ pagination:
   .post .post-list {
     list-style: none;
     padding: 0;
-    margin: 1.5rem 0 0;
+    margin: 1.25rem 0 0;
     display: grid;
-    gap: 0.9rem;
+    gap: 0.85rem;
   }
   .post .post-list > li {
-    border: 1px solid var(--global-divider-color, #e5e7eb);
+    border: 1px solid var(--global-divider-color, #e4e4e7);
     border-radius: 10px;
-    padding: 1.15rem 1.35rem;
+    padding: 1.1rem 1.3rem;
     background: var(--global-card-bg-color, var(--global-bg-color));
-    transition: transform 0.15s ease, border-color 0.15s ease;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
   .post .post-list > li:hover {
-    transform: translateY(-1px);
-    border-color: var(--global-theme-color, #2563eb);
+    border-color: color-mix(in srgb, var(--global-theme-color, #9d174d) 45%, var(--global-divider-color, #e4e4e7));
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
   }
   .post .post-list h3 {
     margin: 0 0 0.35rem;
-    font-size: 1.15rem;
+    font-size: 1.12rem;
+    font-weight: 600;
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+  .post .post-list h3 svg {
+    width: 0.95rem !important;
+    height: 0.95rem !important;
+    flex-shrink: 0;
+    opacity: 0.65;
+  }
+  .post .post-list > li > p {
+    margin-bottom: 0.55rem;
+    color: var(--global-text-color-light, #52525b);
+    font-size: 0.95rem;
   }
   .post .post-meta {
-    font-size: 0.85rem;
-    color: var(--global-text-color-light, #6b7280);
+    font-size: 0.82rem;
+    color: var(--global-text-color-light, #71717a);
     margin-bottom: 0;
   }
   .post .post-list .card-img {
@@ -90,6 +119,7 @@ pagination:
     aspect-ratio: 4 / 3;
   }
 </style>
+
 <div class="post">
 
   {% assign blog_name_size = site.blog_name | size %}
@@ -213,7 +243,7 @@ pagination:
               <p>{{ post.description }}</p>
               <p class="post-meta">
                 {{ read_time }} min read &nbsp; &middot; &nbsp;
-                {{ post.date | date: site.date_format | default: '%B %d, %Y' }}
+                {{ post.date | date: '%b %-d, %Y' }}
               </p>
 
         {% if post.thumbnail %}
