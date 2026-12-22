@@ -114,6 +114,7 @@ jobs:
             --site-accent-active-line: #5eead4;
             --site-accent-ring: rgba(31, 111, 120, 0.28);
             --global-theme-color: var(--site-accent-page);
+            --global-hover-color: var(--site-accent-page);
           }
           html[data-theme="dark"],
           body.dark-theme {
@@ -123,15 +124,52 @@ jobs:
             --site-accent-page: #4db6ac;
             --site-accent-active-line: #99f6e4;
             --site-accent-ring: rgba(77, 182, 172, 0.35);
+            --global-hover-color: var(--site-accent-page);
           }
 
-          /* Crisp white ribbon chrome + icons */
+          /* Ribbon chrome: single horizontal line, white text & icons */
+          header nav,
           .navbar,
           .navbar.fixed-top,
           .site-ribbon {
             background-color: var(--site-ribbon-bg) !important;
             color: var(--site-ribbon-text) !important;
           }
+          header nav > .container,
+          header nav > .container-fluid {
+            display: flex !important;
+            flex-wrap: nowrap !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 1rem;
+          }
+
+          /* Hide duplicate right-side name link when our brand mark is present */
+          .navbar-brand.title:not(.site-brand-mark),
+          .navbar-brand:not(.site-brand-mark) {
+            display: none !important;
+          }
+
+          /* Top-left brand mark */
+          .navbar .site-brand-mark {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.45rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            white-space: nowrap;
+            text-decoration: none !important;
+            margin-right: auto !important;
+            color: var(--site-ribbon-text) !important;
+          }
+
+          /* Force all nav links, search, and toggle icons crisp white */
+          header nav a,
+          header nav .nav-link,
+          header nav .navbar-toggler,
+          header nav button,
+          header nav i,
+          header nav svg,
           .navbar a,
           .navbar .nav-link,
           .navbar .navbar-brand,
@@ -140,34 +178,79 @@ jobs:
           .navbar svg,
           .site-ribbon a,
           #search-toggle,
-          #light-toggle {
+          #light-toggle,
+          #search-toggle *,
+          #light-toggle * {
             color: var(--site-ribbon-text) !important;
+            fill: currentColor !important;
           }
 
-          /* Teal underline on selected / active page */
+          /* Kill purple hover & use bright mint-teal hover + active underline */
+          header nav a:hover,
+          header nav a:focus,
+          header nav .nav-link:hover,
+          header nav .nav-link:focus,
+          .navbar .nav-link:hover,
+          .navbar .nav-link:focus,
+          .navbar .site-brand-mark:hover,
+          .navbar .site-brand-mark:focus,
+          #search-toggle:hover,
+          #light-toggle:hover {
+            color: var(--site-accent-active-line) !important;
+            text-decoration: none !important;
+          }
+
           .navbar .nav-item.active > .nav-link,
           .navbar .nav-link.active,
           .navbar .nav-link[aria-current="page"] {
             color: var(--site-ribbon-text) !important;
-            border-bottom: 2px solid var(--site-accent-active-line);
-            padding-bottom: 0.25rem;
-          }
-
-          /* Top-left brand mark */
-          .navbar .site-brand-mark {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.45rem;
             font-weight: 600;
-            letter-spacing: -0.01em;
-            white-space: nowrap;
-            text-decoration: none;
+            border-bottom: 2px solid var(--site-accent-active-line) !important;
+            padding-bottom: 0.2rem !important;
           }
 
-          /* Name & matching display headers in teal */
+          /* Name & matching display headers in teal, left-aligned on blog header bar */
           h1.post-title,
           .post-header h1,
           .post .header-bar h1 {
+            color: var(--site-accent-page) !important;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+          }
+          .post .header-bar {
+            text-align: left !important;
+            border-left: 3px solid var(--site-accent-page) !important;
+            padding-left: 1rem !important;
+          }
+          .post .header-bar h1,
+          .post .header-bar h2 {
+            text-align: left !important;
+          }
+
+          /* Tag strip & card hover cohesion */
+          .tag-category-list {
+            margin: 1rem 0 1.25rem !important;
+          }
+          .tag-category-list ul {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 0.45rem !important;
+          }
+          .tag-category-list a:hover {
+            color: var(--site-accent-page) !important;
+            border-color: var(--site-accent-page) !important;
+          }
+          .post-list li .card,
+          .card.hoverable {
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+          }
+          .post-list li .card:hover,
+          .card.hoverable:hover {
+            border-color: var(--site-accent-page) !important;
+          }
+          .post-list li .card:hover .card-title,
+          .post-list li a:hover {
             color: var(--site-accent-page) !important;
           }
 
@@ -175,6 +258,11 @@ jobs:
           .site-footer {
             border-top: 2px solid var(--site-accent-site);
           }
+          footer a:hover,
+          .site-footer a:hover {
+            color: var(--site-accent-page) !important;
+          }
+
           a:focus-visible,
           button:focus-visible,
           .btn:focus-visible {
