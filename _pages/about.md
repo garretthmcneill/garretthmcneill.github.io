@@ -6,7 +6,7 @@ subtitle: <a href='https://www.ua.edu/'>The University of Alabama</a> · Psychol
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Image.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Tuscaloosa, AL</p>
