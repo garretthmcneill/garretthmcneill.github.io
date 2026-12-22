@@ -237,6 +237,36 @@ blockquote {
   font-weight: 600;
   margin-top: 1.5rem;
 }
+
+/* Homepage sections, profile caption, and bottom social icon sizing */
+.post h2,
+.publications h2,
+.news h2 {
+  color: var(--site-accent-page) !important;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-top: 2rem;
+}
+.profile .more-info p {
+  margin-bottom: 0.25rem;
+  line-height: 1.35;
+}
+.social .contact-icons,
+.social .contact-icon {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.social .contact-icons a,
+.social .contact-icons img,
+.social .contact-icons svg {
+  max-height: 2rem !important;
+  max-width: 2rem !important;
+  width: auto !important;
+  height: auto !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
