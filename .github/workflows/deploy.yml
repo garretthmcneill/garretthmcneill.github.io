@@ -576,6 +576,26 @@ jobs:
                   flags=re.IGNORECASE,
               )
               cv_html.write_text(cv_text, encoding="utf-8")
+
+          # Recolor GitHub stat/repo cards to match page teal and hide the rank ring on /repositories/
+          repo_html = Path("_site/repositories/index.html")
+          if repo_html.exists():
+              repo_text = repo_html.read_text(encoding="utf-8", errors="ignore")
+              def _tune_github_card(match):
+                  url = match.group(0)
+                  # Strip conflicting color/rank params if present, then append teal + hide_rank
+                  url = re.sub(r'[?&](?:title_color|icon_color|ring_color|hide_rank)=[^&"\']*', '', url)
+                  sep = '&' if '?' in url else '?'
+                  extra = 'title_color=1f6f78&icon_color=1f6f78&ring_color=1f6f78'
+                  if 'github-readme-stats' in url or '/api?' in url:
+                      extra += '&hide_rank=true'
+                  return url + sep + extra
+              repo_text = re.sub(
+                  r'https://[^\s"\']*(?:github-readme-stats|repo-card)[^\s"\']*',
+                  _tune_github_card,
+                  repo_text,
+              )
+              repo_html.write_text(repo_text, encoding="utf-8")
           PY
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
