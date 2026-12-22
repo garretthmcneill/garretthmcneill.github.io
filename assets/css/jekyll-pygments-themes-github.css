@@ -379,6 +379,33 @@ blockquote {
   border-color: var(--site-accent-page) !important;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
 }
+
+/* Publications: filter focus, year rail contrast, and two-accent venue badges */
+.publications .bibliography > li .year,
+.publications h2.bibliography,
+.publications .year {
+  color: rgba(31, 111, 120, 0.45) !important;
+  font-weight: 600;
+}
+html[data-theme="dark"] .publications .year,
+body.dark-theme .publications .year {
+  color: rgba(77, 182, 172, 0.5) !important;
+}
+input#bibsearch:focus,
+.publications input[type="text"]:focus {
+  border-color: var(--site-accent-page) !important;
+  box-shadow: 0 0 0 3px var(--site-accent-ring) !important;
+  outline: none;
+}
+.publications .abbr abbr,
+.publications .abbr .badge {
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+}
+.publications .links .btn:hover {
+  border-color: var(--site-accent-page) !important;
+  color: var(--site-accent-page) !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
