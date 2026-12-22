@@ -1,6 +1,6 @@
 name: Docker Slim
 
-#Only trigger, when the build workflow succeeded
+# Only trigger when the build workflow succeeds
 on:
   push:
     branches:
@@ -48,6 +48,3 @@ jobs:
         with:
           target: amirpourmand/al-folio
           tag: "slim"
-
-      # Push to the registry
-      - run: docker image push amirpourmand/al-folio:slim
