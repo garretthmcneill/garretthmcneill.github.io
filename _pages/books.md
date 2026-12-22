@@ -12,3 +12,13 @@ collection: books
 > -- Carl Sagan, Cosmos, Part 11: The Persistence of Memory (1980)
 
 ## Books that I am reading, have read, or will read
+
+<div class="bookshelf-toolbar" aria-label="Filter bookshelf">
+  <div class="bookshelf-filter-bar" role="group" aria-label="Reading status">
+    <button type="button" class="shelf-filter-btn is-active" data-shelf-filter="all">All</button>
+    <button type="button" class="shelf-filter-btn" data-shelf-filter="finished">Finished</button>
+    <button type="button" class="shelf-filter-btn" data-shelf-filter="reading">Reading</button>
+    <button type="button" class="shelf-filter-btn" data-shelf-filter="queued">Queued</button>
+  </div>
+  <p class="bookshelf-legend">Ribbons mark reading status; hover or tap any cover for quick context.</p>
+</div>
