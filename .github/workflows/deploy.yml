@@ -647,6 +647,50 @@ jobs:
             border-color: var(--site-accent-page) !important;
             box-shadow: 0 0 0 3px rgba(31, 111, 120, 0.14) !important;
           }
+          /* CV-EDITORIAL-V2 */
+          .cv .card,
+          .cv-section,
+          article .card {
+            background: transparent !important;
+            border: none !important;
+            border-top: 2px solid var(--site-accent-page) !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            padding: 1rem 0 0.5rem !important;
+            margin-bottom: 1.75rem !important;
+          }
+          .cv .card-header,
+          .cv h2,
+          .cv h3 {
+            background: transparent !important;
+            border: none !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            color: var(--global-text-color) !important;
+            font-weight: 700 !important;
+          }
+          .cv .card-body {
+            padding: 0.35rem 0 0 !important;
+          }
+          .cv .btn,
+          .cv a[href$=".pdf"],
+          button[onclick*="print"] {
+            background-color: var(--site-accent-page) !important;
+            color: #ffffff !important;
+            border: 1px solid var(--site-accent-page) !important;
+            border-radius: 6px !important;
+            padding: 0.45rem 0.95rem !important;
+            font-weight: 600 !important;
+            text-decoration: none !important;
+          }
+          .cv .btn:hover,
+          .cv a[href$=".pdf"]:hover {
+            opacity: 0.92 !important;
+            color: #ffffff !important;
+          }
+          .cv ul {
+            margin-bottom: 0.25rem !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
