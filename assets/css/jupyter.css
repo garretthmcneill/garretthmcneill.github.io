@@ -798,6 +798,46 @@ figure.cover figcaption.reading {
   text-decoration: underline !important;
   text-underline-offset: 2px;
 }
+
+/* CV header row + Download / Print PDF button */
+.cv-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.38rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--site-accent-page) !important;
+  border: 1px solid var(--site-accent-page);
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.cv-download-btn:hover {
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+}
+@media print {
+  header, footer, #progress, .cv-download-btn, #back-to-top {
+    display: none !important;
+  }
+  body.fixed-top-nav {
+    padding-top: 0 !important;
+  }
+  .post article .card {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
