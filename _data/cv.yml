@@ -7,9 +7,9 @@ cv:
     - network: GitHub
       username: garretthmcneill
   sections:
-    summary:
+    Summary:
       - Undergraduate researcher in psychology, anthropology, and religious studies, working across social-cognition, social-network, and clinical-community settings to examine how cultural and religious context shapes psychological distress and help-seeking.
-    education:
+    Education:
       - institution: University of Alabama, Tuscaloosa
         area: Psychology, Anthropology (Health Professions), Religious Studies, & Randall Research Scholars Program
         degree: BS / BA / Minor
@@ -18,7 +18,7 @@ cv:
         highlights:
           - BS Psychology · BA Anthropology (Health Professions) · BA Religious Studies · Minor in Randall Research Scholars Program.
           - 4.0 GPA.
-    research_experience:
+    Research Experience:
       - company: Human Behavioral Ecology Research Group (HBERG), University of Alabama
         position: "Research Assistant (PI: Dr. Christopher Lynn, Department of Anthropology)"
         location: Tuscaloosa, AL
@@ -40,7 +40,7 @@ cv:
         highlights:
           - Tullett's lab studies how people form and revise beliefs across political, religious, and scientific domains, with a focus on open science and replication.
           - Contributed to Add Health analysis of arrest and incarceration among sexual minorities (Stephens et al. 2025, published), and a CREP replication of the illusory truth effect.
-    clinical_and_community_experience:
+    Clinical and Community Experience:
       - company: UA Project HEALTH
         position: Healthy Minds Intern (Informal Track)
         location: Tuscaloosa, AL
@@ -61,13 +61,13 @@ cv:
         highlights:
           - UAB Heersink School of Medicine rural rotation at a critical access hospital serving the Alabama Black Belt, spanning ICU, med-surg, ER, and adult psychiatry.
           - "Community health project: pediatric play-hospital design and pre/post attitudinal study at Westside Elementary School; Innovate Alabama grant in progress."
-    publications_and_scholarship:
+    Publications and Scholarship:
       - bullet: "Peer-Reviewed: Stephens, C., Williams, A., Reed, A., McNeill, G., and Moore, T. (2025). Sexual Minority Persons' Life Course Experiences with Arrest and Incarceration. Journal of Science and Health at The University of Alabama."
       - bullet: "Conference Presentation: McNeill, G., Hall, B., and Hart, W. (2026, April). Prejudice as identity-signaling: Differential effects of social and personal feedback on Christian attitudes toward atheists. Poster, URCA Conference, University of Alabama, Tuscaloosa, AL."
       - bullet: "Editorial: Assistant Editor, Journal of Science and Health at The University of Alabama (JOSHUA) · Fall 2026–present. Editorial role at an interdisciplinary research journal written, edited, and published by University of Alabama undergraduates."
-    honors:
+    Honors:
       - bullet: Psi Chi · International Honor Society in Psychology · 2025–present
-    leadership_and_involvement:
+    Leadership and Involvement:
       - company: Honors College Advisory Board
         position: Randall Research Scholars Program Representative
         date: Fall 2026–present
