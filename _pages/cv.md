@@ -26,8 +26,8 @@ nav_order: 5
     <li class="list-group-item">
       <div class="font-weight-bold">University of Alabama, Tuscaloosa <span class="font-weight-normal">— Tuscaloosa, AL · <em>Expected May 2028</em></span></div>
       <ul class="mt-2 mb-0">
-        <li>BS Psychology · BA Anthropology (Health Professions) · BA Religious Studies · Minor in Randall Research Scholars Program.</li>
-        <li>4.0 GPA.</li>
+        <li>BS Psychology · BA Anthropology (Health Professions) · BA Religious Studies · Minor in Randall Research Scholars Program</li>
+        <li>4.0 GPA</li>
       </ul>
     </li>
   </ul>
@@ -57,7 +57,7 @@ nav_order: 5
       <div><em>Research Assistant (PI: Dr. Alexa Tullett, Department of Psychology)</em></div>
       <ul class="mt-2 mb-0">
         <li>Tullett’s lab studies how people form and revise beliefs across political, religious, and scientific domains, with a focus on open science and replication.</li>
-        <li>Contributed to Add Health analysis of arrest and incarceration among sexual minorities (Stephens et al. 2025, published), and a CREP replication of the illusory truth effect.</li>
+        <li>Contributed to Add Health analysis of arrest and incarceration among sexual minorities (Stephens et al., 2025, published), and a CREP replication of the illusory truth effect.</li>
       </ul>
     </li>
   </ul>
