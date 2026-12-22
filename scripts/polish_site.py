@@ -34,6 +34,7 @@ a.navbar-brand {
   line-height: 1 !important;
   font-weight: 700 !important;
   letter-spacing: -0.02em !important;
+  color: #7c351e !important;
 }
 nav.navbar .navbar-brand svg,
 nav.navbar .navbar-brand img,
@@ -41,6 +42,20 @@ header .navbar-brand svg,
 header .navbar-brand img {
   height: 1.65rem !important;
   width: auto !important;
+}
+blockquote,
+.blockquote {
+  border-left-color: #7c351e !important;
+}
+a,
+.post-title a,
+.news tr a {
+  color: #7c351e;
+}
+a:hover,
+.post-title a:hover,
+.news tr a:hover {
+  color: #b87f14;
 }
 .post p,
 .post article p,
@@ -72,7 +87,9 @@ header .navbar-brand img {
   font-size: 1.25rem !important;
   line-height: 1.3 !important;
 }
-.hero-cta-row {
+.hero-cta-row,
+.post .btn-row,
+.about .btn-row {
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
@@ -81,6 +98,7 @@ header .navbar-brand img {
 }
 .hero-cta-row .btn,
 .hero-cta-row a.btn,
+.hero-cta-row a,
 .cv .btn,
 .cv a[href$=".pdf"] {
   font-size: 1.08rem !important;
@@ -92,7 +110,9 @@ header .navbar-brand img {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
+  text-decoration: none !important;
 }
+.hero-cta-row > a:first-child,
 .hero-cta-row .btn-primary,
 .hero-cta-row a[href*="cv"],
 .cv .btn,
@@ -101,11 +121,24 @@ header .navbar-brand img {
   border: 1.5px solid #7c351e !important;
   color: #f6c453 !important;
 }
+.hero-cta-row > a:first-child:hover,
+.hero-cta-row .btn-primary:hover,
+.hero-cta-row a[href*="cv"]:hover {
+  background-color: #632815 !important;
+  border-color: #632815 !important;
+  color: #ffe08a !important;
+}
+.hero-cta-row > a:not(:first-child):not(.btn-primary),
 .hero-cta-row .btn:not(.btn-primary),
 .hero-cta-row a.btn:not(.btn-primary) {
   background-color: #fffdf9 !important;
   border: 1.5px solid #b87f14 !important;
   color: #8f600b !important;
+}
+.hero-cta-row > a:not(:first-child):not(.btn-primary):hover,
+.hero-cta-row .btn:not(.btn-primary):hover {
+  background-color: rgba(246, 196, 83, 0.16) !important;
+  border-color: #8f600b !important;
 }
 .projects .row,
 .projects .grid {
@@ -184,15 +217,27 @@ POLISH_SCRIPT = """
 """
 
 
-def polish_css() -> None:
-    for css_file in SITE_DIR.rglob("main.css"):
-        text = css_file.read_text(encoding="utf-8", errors="ignore")
-        text = re.sub(r"/\* THEORISE-POLISH-START \*/.*?/\* THEORISE-POLISH-END \*/", "", text, flags=re.S)
-        css_file.write_text(text.rstrip() + "\n" + POLISH_CSS.strip() + "\n", encoding="utf-8")
+def polish_css() -> int:
+    css_files = [p for p in SITE_DIR.rglob("*.css") if p.name != "theorise-polish.css"]
+    patched = 0
+    for css_file in css_files:
+        if css_file.name == "main.css" or "main" in css_file.stem:
+            text = css_file.read_text(encoding="utf-8", errors="ignore")
+            text = re.sub(r"/\* THEORISE-POLISH-START \*/.*?/\* THEORISE-POLISH-END \*/", "", text, flags=re.S)
+            css_file.write_text(text.rstrip() + "\n" + POLISH_CSS.strip() + "\n", encoding="utf-8")
+            patched += 1
+
+    fallback_css = SITE_DIR / "assets" / "css" / "theorise-polish.css"
+    fallback_css.parent.mkdir(parents=True, exist_ok=True)
+    fallback_css.write_text(POLISH_CSS.strip() + "\n", encoding="utf-8")
+    return patched
 
 
-def polish_html() -> None:
+def polish_html() -> int:
     favicon_tag = '<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">'
+    style_tag = f'<style id="theorise-polish">\n{POLISH_CSS.strip()}\n</style>'
+    updated_count = 0
+
     for html_file in SITE_DIR.rglob("*.html"):
         text = html_file.read_text(encoding="utf-8", errors="ignore")
         updated = re.sub(
@@ -203,18 +248,30 @@ def polish_html() -> None:
         )
         if "/assets/img/favicon.svg" not in updated and "</head>" in updated:
             updated = updated.replace("</head>", f"  {favicon_tag}\n</head>", 1)
+
+        updated = re.sub(r'<style id="theorise-polish">.*?</style>\s*', "", updated, flags=re.S)
+        if "</head>" in updated:
+            updated = updated.replace("</head>", f"{style_tag}\n</head>", 1)
+
         if "scrubSearchHint" not in updated and "</body>" in updated:
             updated = updated.replace("</body>", POLISH_SCRIPT.strip() + "\n</body>", 1)
         if updated != text:
             html_file.write_text(updated, encoding="utf-8")
+            updated_count += 1
+    return updated_count
 
 
 def main() -> None:
     if not SITE_DIR.exists():
         raise SystemExit("_site directory not found; run Jekyll build first.")
-    polish_css()
-    polish_html()
-    print("[polish_site] Applied CSS, favicon, ribbon, and search-hint cleanup.")
+    css_count = polish_css()
+    html_count = polish_html()
+    style_hits = sum(
+        1 for p in SITE_DIR.rglob("*.html")
+        if 'id="theorise-polish"' in p.read_text(encoding="utf-8", errors="ignore")
+    )
+    fallback_size = (SITE_DIR / "assets" / "css" / "theorise-polish.css").stat().st_size
+    print(f"[polish_site] Patched {css_count} CSS bundle(s), {html_count} HTML file(s), inline_tags={style_hits}, fallback_bytes={fallback_size}.")
 
 
 if __name__ == "__main__":
