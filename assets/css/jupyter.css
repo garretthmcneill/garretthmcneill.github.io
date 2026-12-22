@@ -392,4 +392,4 @@ button[data-filter].active, button[data-filter]:hover, .filter-btn.active, .filt
 .hero-btn-primary { background-color: var(--site-accent-page) !important; color: #ffffff !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
 .hero-btn-primary:hover { opacity: 0.9 !important; color: #ffffff !important; text-decoration: none !important; }
 .hero-btn-outline { background-color: transparent !important; color: var(--site-accent-page) !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
-.hero-btn-outline:hover { background-color: rgba(31, 111, 120, 0.08) !important; text-decoration: none !important; }
+.hero-btn-outline:hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }

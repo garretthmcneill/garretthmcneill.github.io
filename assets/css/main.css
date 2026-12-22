@@ -10,14 +10,14 @@ button[data-filter].active, button[data-filter]:hover, .filter-btn.active, .filt
 .hero-btn-primary { background-color: var(--site-accent-page) !important; color: #ffffff !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
 .hero-btn-primary:hover { opacity: 0.9 !important; color: #ffffff !important; text-decoration: none !important; }
 .hero-btn-outline { background-color: transparent !important; color: var(--site-accent-page) !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
-.hero-btn-outline:hover { background-color: rgba(31, 111, 120, 0.08) !important; text-decoration: none !important; }
+.hero-btn-outline:hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
 /* SITE-RIBBON-CORE */
 :root {
-  --global-theme-color: #1f6f78 !important;
-  --global-hover-color: #154f56 !important;
+  --global-theme-color: #b87f14 !important;
+  --global-hover-color: #8f600b !important;
   --site-ribbon-bg: #7c351e;
   --site-ribbon-text: #ffffff;
-  --site-accent-page: #1f6f78;
+  --site-accent-page: #b87f14;
   --site-accent-soft: #5eead4;
   --site-brand-rise: #f6c453;
 }
@@ -62,7 +62,7 @@ a, .publications .abbr .badge, .badge {
 }
 blockquote {
   border-left: 3px solid var(--site-accent-page) !important;
-  background: rgba(31, 111, 120, 0.04) !important;
+  background: rgba(184, 127, 20, 0.04) !important;
   padding: 0.65rem 1.1rem !important;
   margin: 1rem 0 1.35rem !important;
   font-size: 1.05rem !important;
@@ -76,7 +76,7 @@ blockquote {
 /* BLOG-PAGE-POLISH */
 .header-bar {
   border-left: none !important;
-  border-bottom: 1px solid rgba(31, 111, 120, 0.2) !important;
+  border-bottom: 1px solid rgba(184, 127, 20, 0.2) !important;
   padding: 1.25rem 0 1rem !important;
   margin-bottom: 1.5rem !important;
   text-align: left !important;
@@ -97,7 +97,7 @@ blockquote {
   margin-bottom: 0.75rem !important;
 }
 .tag-category-list a {
-  border: 1px solid rgba(31, 111, 120, 0.28) !important;
+  border: 1px solid rgba(184, 127, 20, 0.28) !important;
   border-radius: 999px !important;
   padding: 0.2rem 0.75rem !important;
   font-size: 0.85rem !important;
@@ -106,7 +106,7 @@ blockquote {
 }
 .tag-category-list a:hover {
   border-color: var(--site-accent-page) !important;
-  background-color: rgba(31, 111, 120, 0.08) !important;
+  background-color: rgba(184, 127, 20, 0.08) !important;
   color: var(--site-accent-page) !important;
   text-decoration: none !important;
 }
@@ -129,7 +129,7 @@ progress::-moz-progress-bar {
 }
 blockquote {
   border-left: 3px solid var(--site-accent-page) !important;
-  background: rgba(31, 111, 120, 0.04) !important;
+  background: rgba(184, 127, 20, 0.04) !important;
   padding: 0.7rem 1.15rem !important;
   margin: 1rem 0 1.5rem !important;
   border-radius: 0 4px 4px 0 !important;
@@ -140,7 +140,7 @@ blockquote {
 .reading-list-controls button,
 button[data-filter] {
   background: transparent !important;
-  border: 1px solid rgba(31, 111, 120, 0.35) !important;
+  border: 1px solid rgba(184, 127, 20, 0.35) !important;
   color: var(--global-text-color) !important;
   border-radius: 999px !important;
   padding: 0.25rem 0.85rem !important;
@@ -171,7 +171,7 @@ figure.cover img,
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important;
 }
 h2.year {
-  border-bottom: 1px solid rgba(31, 111, 120, 0.2) !important;
+  border-bottom: 1px solid rgba(184, 127, 20, 0.2) !important;
   padding-bottom: 0.35rem !important;
   margin: 1.75rem 0 1.25rem !important;
 }
@@ -183,33 +183,33 @@ article blockquote,
 blockquote.blockquote {
   border-left-color: var(--site-accent-page) !important;
   border-left-width: 3px !important;
-  background-color: rgba(31, 111, 120, 0.04) !important;
+  background-color: rgba(184, 127, 20, 0.04) !important;
 }
 /* PROJECTS-POLISH */
 .projects blockquote,
 .projects .blockquote,
 main blockquote {
   border-left: 3px solid var(--site-accent-page) !important;
-  background: rgba(31, 111, 120, 0.04) !important;
+  background: rgba(184, 127, 20, 0.04) !important;
   padding: 0.65rem 1.1rem !important;
   border-radius: 0 4px 4px 0 !important;
 }
 .projects h2.category,
 .projects .category {
   color: var(--site-accent-page) !important;
-  border-bottom-color: rgba(31, 111, 120, 0.25) !important;
+  border-bottom-color: rgba(184, 127, 20, 0.25) !important;
   font-weight: 600 !important;
   letter-spacing: 0.02em !important;
 }
 .projects .card {
-  border: 1px solid rgba(31, 111, 120, 0.16) !important;
+  border: 1px solid rgba(184, 127, 20, 0.16) !important;
   border-radius: 8px !important;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05) !important;
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease !important;
 }
 .projects .card:hover {
   transform: translateY(-2px) !important;
-  border-color: rgba(31, 111, 120, 0.45) !important;
+  border-color: rgba(184, 127, 20, 0.45) !important;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.09) !important;
 }
 .projects .card-title {
@@ -285,7 +285,7 @@ main blockquote {
   display: none !important;
 }
 .post-list li {
-  border: 1px solid rgba(31, 111, 120, 0.18) !important;
+  border: 1px solid rgba(184, 127, 20, 0.18) !important;
   border-left: 3px solid var(--site-accent-page) !important;
   border-radius: 0 8px 8px 0 !important;
   padding: 1.25rem 1.5rem !important;
@@ -296,7 +296,7 @@ main blockquote {
 .post-list li:hover {
   transform: translateY(-2px) !important;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08) !important;
-  border-color: rgba(31, 111, 120, 0.45) !important;
+  border-color: rgba(184, 127, 20, 0.45) !important;
 }
 .post-list .post-title,
 .post-list h3 a {
@@ -317,7 +317,7 @@ main blockquote {
 .bookshelf .ribbon,
 .book-ribbon,
 [class*="ribbon"] {
-  background-color: rgba(31, 111, 120, 0.92) !important;
+  background-color: rgba(184, 127, 20, 0.92) !important;
   color: #ffffff !important;
   letter-spacing: 0.08em !important;
   font-size: 0.68rem !important;
@@ -347,7 +347,7 @@ h2.year {
 .bibliography .year {
   color: var(--site-accent-page) !important;
   text-align: left !important;
-  border-bottom: 1px solid rgba(31, 111, 120, 0.22) !important;
+  border-bottom: 1px solid rgba(184, 127, 20, 0.22) !important;
   padding-bottom: 0.35rem !important;
   margin: 1.5rem 0 1rem !important;
   font-weight: 700 !important;
@@ -380,14 +380,14 @@ h2.year {
 }
 input#bibsearch,
 .publications input[type="text"] {
-  border-color: rgba(31, 111, 120, 0.35) !important;
+  border-color: rgba(184, 127, 20, 0.35) !important;
   border-radius: 6px !important;
 }
 input#bibsearch:focus,
 .publications input[type="text"]:focus {
   outline: none !important;
   border-color: var(--site-accent-page) !important;
-  box-shadow: 0 0 0 3px rgba(31, 111, 120, 0.14) !important;
+  box-shadow: 0 0 0 3px rgba(184, 127, 20, 0.14) !important;
 }
 /* CV-EDITORIAL-V2 */
 .cv .card,
@@ -436,7 +436,7 @@ button[onclick*="print"] {
 /* REPOS-POLISH */
 .repositories h2 {
   color: var(--site-accent-page) !important;
-  border-bottom: 1px solid rgba(31, 111, 120, 0.22) !important;
+  border-bottom: 1px solid rgba(184, 127, 20, 0.22) !important;
   padding-bottom: 0.35rem !important;
   margin: 1.5rem 0 1rem !important;
   font-weight: 600 !important;
@@ -470,8 +470,8 @@ button[aria-label*="search"] kbd {
   display: none !important;
 }
 ninja-keys {
-  --ninja-accent-color: #1f6f78 !important;
-  --ninja-selected-background: rgba(31, 111, 120, 0.12) !important;
+  --ninja-accent-color: #b87f14 !important;
+  --ninja-selected-background: rgba(184, 127, 20, 0.12) !important;
   --ninja-font-family: inherit !important;
   --ninja-backdrop-filter: blur(2px) !important;
   --ninja-z-index: 2000 !important;
@@ -491,8 +491,8 @@ ninja-keys .actions-list {
 }
 ninja-keys .ninja-action.selected,
 ninja-keys .selected {
-  border-left: 3px solid #1f6f78 !important;
-  color: #1f6f78 !important;
+  border-left: 3px solid #b87f14 !important;
+  color: #b87f14 !important;
   font-weight: 600 !important;
 }
 ninja-keys .ninja-footer,
@@ -577,6 +577,32 @@ body {
   width: 30% !important;
   max-width: 310px !important;
   margin-left: 2.25rem !important;
+}
+/* AMBER-GLOBAL-OVERRIDE */
+:root {
+  --site-accent-page: #b87f14 !important;
+  --global-theme-color: #b87f14 !important;
+  --global-hover-color: #8f600b !important;
+}
+ninja-keys {
+  --ninja-accent-color: #b87f14 !important;
+  --ninja-selected-background: rgba(246, 196, 83, 0.2) !important;
+}
+.btn-primary,
+.publications .abbr .badge,
+.cv .btn,
+.cv a[href$=".pdf"],
+button[data-filter].active,
+[class*="filter"] button.active {
+  background-color: #b87f14 !important;
+  border-color: #b87f14 !important;
+  color: #ffffff !important;
+}
+.hero-cta-row .btn-primary,
+a.btn[href*="cv"] {
+  background-color: #7c351e !important;
+  border-color: #7c351e !important;
+  color: #f6c453 !important;
 }
 .publications .abbr .badge,
 .badge.badge-pill {
