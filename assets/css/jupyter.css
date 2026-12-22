@@ -838,6 +838,24 @@ figure.cover figcaption.reading {
     break-inside: avoid;
   }
 }
+
+/* High-specificity override for al_folio_core bookshelf ribbons */
+article figure.cover figcaption.finished,
+article figcaption.finished,
+figcaption.finished {
+  background: var(--site-accent-page) !important;
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+  border-color: var(--site-accent-page) !important;
+}
+article figure.cover figcaption.reading,
+article figcaption.reading,
+figcaption.reading {
+  background: var(--site-accent-site) !important;
+  background-color: var(--site-accent-site) !important;
+  color: #ffffff !important;
+  border-color: var(--site-accent-site) !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
