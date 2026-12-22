@@ -754,7 +754,7 @@ jobs:
                   r_text,
               )
               repo_html.write_text(r_text, encoding="utf-8")
-              print(f"[polish] Patched {stats_state[\x27patched\x27]} stats URL(s) in {repo_html}")
+              print(f"[polish] Patched {stats_state['patched']} stats URL(s) in {repo_html}")
 
           # 3. Homepage hero CTA buttons, portrait polish, & bookshelf CSS
           css = """
