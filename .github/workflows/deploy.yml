@@ -477,6 +477,38 @@ jobs:
           .projects .card-text {
             color: var(--global-text-color-light) !important;
           }
+          /* SPATIAL-ORIENTATION-POLISH */
+          .post article blockquote,
+          .post blockquote {
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            margin: 0.9rem 0 1.25rem !important;
+            padding: 0.65rem 1.1rem !important;
+          }
+          .profile {
+            margin-top: 0.35rem !important;
+            margin-bottom: 1.25rem !important;
+          }
+          .hero-cta-row {
+            clear: both !important;
+            margin: 1.35rem 0 2.25rem !important;
+            display: flex !important;
+            gap: 0.75rem !important;
+            align-items: center !important;
+          }
+          .news table td:first-child,
+          .news .table td:first-child {
+            width: 1% !important;
+            white-space: nowrap !important;
+            padding-right: 1.5rem !important;
+            color: var(--global-text-color-light) !important;
+          }
+          .news h2,
+          .publications h2 {
+            margin-top: 0.5rem !important;
+            margin-bottom: 1rem !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
