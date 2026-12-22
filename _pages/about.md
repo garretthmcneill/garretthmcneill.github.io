@@ -8,14 +8,13 @@ profile:
   align: right
   image: Image.jpeg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Randall Research Scholars Program</p>
+  more_info:
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -29,6 +28,6 @@ I am an undergraduate researcher at The University of Alabama studying Psycholog
 
 This site is a space for **science communication as public advocacy**: translating dense academic theory and empirical research into clear, practical, take-home-with-you takeaways. Every essay, book review, and research note follows a progressive structure so you can read at whatever depth you need—starting with the practical takeaway, then stepping down into the underlying mechanism, critical limits, and full source citations.
 
-Beyond coursework and lab research, I am preparing for a joint J.D./M.S.W. pathway focused on trauma-informed clinical practice and systemic legal advocacy for immigrant communities. Browse my latest posts below, or check the repositories for citations and project notes.
+Beyond coursework and lab research, I am preparing for a joint J.D./M.S.W. pathway focused on trauma-informed clinical practice and systemic legal advocacy for immigrant communities. Browse my latest posts on the [blog](/blog/), or check the repositories for citations and project notes.
 
 <div class="hero-cta-row"><a href="/cv/" class="btn btn-sm hero-btn-primary">Read the CV</a><a href="/publications/" class="btn btn-sm hero-btn-outline">View Publications</a></div>
