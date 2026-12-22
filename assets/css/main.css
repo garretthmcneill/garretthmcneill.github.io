@@ -13,6 +13,8 @@ button[data-filter].active, button[data-filter]:hover, .filter-btn.active, .filt
 .hero-btn-outline:hover { background-color: rgba(31, 111, 120, 0.08) !important; text-decoration: none !important; }
 /* SITE-RIBBON-CORE */
 :root {
+  --global-theme-color: #1f6f78 !important;
+  --global-hover-color: #154f56 !important;
   --site-ribbon-bg: #7c351e;
   --site-ribbon-text: #ffffff;
   --site-accent-page: #1f6f78;
