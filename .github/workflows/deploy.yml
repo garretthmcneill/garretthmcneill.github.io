@@ -459,6 +459,19 @@ jobs:
               )
               if count:
                   html_file.write_text(updated, encoding="utf-8")
+
+          # Show "Curriculum Vitae" as the /cv/ page H1 while keeping "cv" short in the navbar
+          cv_html = Path("_site/cv/index.html")
+          if cv_html.exists():
+              cv_text = cv_html.read_text(encoding="utf-8", errors="ignore")
+              cv_text = re.sub(
+                  r'(<h1\b[^>]*class="[^"]*post-title[^"]*"[^>]*>\s*)cv(\s*</h1>)',
+                  r'\1Curriculum Vitae\2',
+                  cv_text,
+                  count=1,
+                  flags=re.IGNORECASE,
+              )
+              cv_html.write_text(cv_text, encoding="utf-8")
           PY
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
