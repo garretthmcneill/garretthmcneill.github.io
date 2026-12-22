@@ -204,6 +204,19 @@ main a[href$=".pdf"],
   border: 1.5px solid #7c351e !important;
   color: #f6c453 !important;
 }
+.header-bar,
+.post .post-header,
+.blog .post-header {
+  text-align: left !important;
+  border-left: 3px solid #b87f14 !important;
+  padding-left: 0.9rem !important;
+}
+.header-bar h1,
+.header-bar p,
+.post .post-header h1,
+.post .post-header p {
+  text-align: left !important;
+}
 /* THEORISE-POLISH-END */
 """
 
