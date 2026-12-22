@@ -4,6 +4,8 @@ module.exports = {
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**/*.html"],
   safelist: [
+    "site-ribbon",
+    "site-footer",
     "collapse",
     "collapsing",
     "show",
