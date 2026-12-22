@@ -144,4 +144,4 @@ pagination:
       <p>{{ post.description }}</p>
       <p class="post-meta">
         {{ read_time }} min read &nbsp; &middot; &nbsp;
-        {{ post.date | date: '%
+        {{ post.date | date: site.date_format | default: '%B %d, %Y' }}
