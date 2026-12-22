@@ -482,6 +482,29 @@ jobs:
             text-decoration: underline !important;
             text-underline-offset: 2px;
           }
+
+          /* Exact match for al_folio_core /books/ markup (no .books wrapper) */
+          figure.cover {
+            border-radius: 4px;
+            overflow: hidden;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+          }
+          figure.cover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+          }
+          figure.cover figcaption.finished {
+            background-color: var(--site-accent-page) !important;
+            color: #ffffff !important;
+            font-weight: 600 !important;
+            letter-spacing: 0.04em !important;
+          }
+          figure.cover figcaption.reading {
+            background-color: var(--site-accent-site) !important;
+            color: #ffffff !important;
+            font-weight: 600 !important;
+            letter-spacing: 0.04em !important;
+          }
           footer,
           .site-footer {
             border-top: 2px solid var(--site-accent-site);
