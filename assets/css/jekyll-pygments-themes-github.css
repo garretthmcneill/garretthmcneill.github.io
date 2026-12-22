@@ -247,6 +247,49 @@ h1.post-title,
   color: var(--site-accent-page) !important;
 }
 
+
+/* Left-align tag/category strip & tighten pill spacing */
+.tag-category-list,
+.post .tag-list,
+.category-list {
+  text-align: left !important;
+  justify-content: flex-start !important;
+}
+.tag-category-list ul,
+.tag-category-list .list-inline {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 0.45rem 0.65rem !important;
+}
+.tag-category-list a,
+.tag-category-list .badge {
+  border-color: rgba(31, 111, 120, 0.28) !important;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+.tag-category-list a:hover {
+  background-color: rgba(31, 111, 120, 0.08) !important;
+}
+html[data-theme="dark"] .tag-category-list a,
+body.dark-theme .tag-category-list a {
+  border-color: rgba(77, 182, 172, 0.35) !important;
+}
+html[data-theme="dark"] .tag-category-list a:hover,
+body.dark-theme .tag-category-list a:hover {
+  background-color: rgba(77, 182, 172, 0.14) !important;
+}
+
+/* Subtle card hover rail & uniform metadata */
+.post-list li .card:hover,
+.card.hoverable:hover {
+  box-shadow: inset 3px 0 0 var(--site-accent-page);
+}
+.post-list .post-meta,
+.card .card-text.text-muted {
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
