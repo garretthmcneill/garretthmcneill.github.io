@@ -34,6 +34,7 @@ a.navbar-brand {
   line-height: 1 !important;
   font-weight: 700 !important;
   letter-spacing: -0.02em !important;
+  color: #7c351e !important;
 }
 nav.navbar .navbar-brand svg,
 nav.navbar .navbar-brand img,
@@ -86,7 +87,9 @@ a:hover,
   font-size: 1.25rem !important;
   line-height: 1.3 !important;
 }
-.hero-cta-row {
+.hero-cta-row,
+.post .btn-row,
+.about .btn-row {
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
@@ -95,6 +98,7 @@ a:hover,
 }
 .hero-cta-row .btn,
 .hero-cta-row a.btn,
+.hero-cta-row a,
 .cv .btn,
 .cv a[href$=".pdf"] {
   font-size: 1.08rem !important;
@@ -106,7 +110,9 @@ a:hover,
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
+  text-decoration: none !important;
 }
+.hero-cta-row > a:first-child,
 .hero-cta-row .btn-primary,
 .hero-cta-row a[href*="cv"],
 .cv .btn,
@@ -115,11 +121,24 @@ a:hover,
   border: 1.5px solid #7c351e !important;
   color: #f6c453 !important;
 }
+.hero-cta-row > a:first-child:hover,
+.hero-cta-row .btn-primary:hover,
+.hero-cta-row a[href*="cv"]:hover {
+  background-color: #632815 !important;
+  border-color: #632815 !important;
+  color: #ffe08a !important;
+}
+.hero-cta-row > a:not(:first-child):not(.btn-primary),
 .hero-cta-row .btn:not(.btn-primary),
 .hero-cta-row a.btn:not(.btn-primary) {
   background-color: #fffdf9 !important;
   border: 1.5px solid #b87f14 !important;
   color: #8f600b !important;
+}
+.hero-cta-row > a:not(:first-child):not(.btn-primary):hover,
+.hero-cta-row .btn:not(.btn-primary):hover {
+  background-color: rgba(246, 196, 83, 0.16) !important;
+  border-color: #8f600b !important;
 }
 .projects .row,
 .projects .grid {
@@ -247,7 +266,12 @@ def main() -> None:
         raise SystemExit("_site directory not found; run Jekyll build first.")
     css_count = polish_css()
     html_count = polish_html()
-    print(f"[polish_site] Patched {css_count} CSS bundle(s) and {html_count} HTML file(s).")
+    style_hits = sum(
+        1 for p in SITE_DIR.rglob("*.html")
+        if 'id="theorise-polish"' in p.read_text(encoding="utf-8", errors="ignore")
+    )
+    fallback_size = (SITE_DIR / "assets" / "css" / "theorise-polish.css").stat().st_size
+    print(f"[polish_site] Patched {css_count} CSS bundle(s), {html_count} HTML file(s), inline_tags={style_hits}, fallback_bytes={fallback_size}.")
 
 
 if __name__ == "__main__":
