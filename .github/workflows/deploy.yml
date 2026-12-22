@@ -316,6 +316,19 @@ jobs:
           a, .publications .abbr .badge, .badge {
             color: var(--site-accent-page);
           }
+          blockquote {
+            border-left: 3px solid var(--site-accent-page) !important;
+            background: rgba(31, 111, 120, 0.04) !important;
+            padding: 0.65rem 1.1rem !important;
+            margin: 1rem 0 1.35rem !important;
+            font-size: 1.05rem !important;
+            color: var(--global-text-color) !important;
+            border-radius: 0 4px 4px 0 !important;
+          }
+          .profile img {
+            border-radius: 8px !important;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08) !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
