@@ -399,6 +399,23 @@ figure.cover figcaption.reading {
   font-weight: 600 !important;
   letter-spacing: 0.04em !important;
 }
+
+/* Exact match for al_folio_core /cv/ markup (no .cv wrapper) */
+.post article .card:has(> h3.card-title) {
+  border-left: 3px solid var(--site-accent-page) !important;
+}
+.post article .card > h3.card-title {
+  color: var(--site-accent-page) !important;
+  font-weight: 600 !important;
+}
+.post article .card .list-group-item ul li {
+  margin-bottom: 0.28rem !important;
+}
+.post article .card a:hover {
+  color: var(--site-accent-page) !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
