@@ -119,6 +119,35 @@ pagination:
     aspect-ratio: 4 / 3;
   }
 </style>
+<style>
+  .post {
+    --accent-green: #2f6f4e;
+    --accent-teal: #1f6f78;
+    --accent-orange: #c85a17;
+    --global-theme-color: var(--accent-green);
+  }
+  html[data-theme="dark"] .post,
+  body.dark-theme .post {
+    --accent-green: #52a67a;
+    --accent-teal: #4db6ac;
+    --accent-orange: #f08a4b;
+  }
+  .post .header-bar {
+    border-left: 3px solid var(--accent-green);
+  }
+  .post .post-list a.post-title,
+  .post .featured-posts a {
+    color: var(--accent-teal);
+  }
+  .post .tag-category-list li > a:hover,
+  .post .post-list > li:hover {
+    border-color: var(--accent-teal);
+  }
+  .post .featured-posts .fa-thumbtack,
+  .post .tag-category-list li > a .fa-hashtag {
+    color: var(--accent-orange);
+  }
+</style>
 
 <div class="post">
 
