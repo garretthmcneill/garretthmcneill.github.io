@@ -290,6 +290,46 @@ body.dark-theme .tag-category-list a:hover {
   font-size: 0.875rem;
   letter-spacing: 0.01em;
 }
+
+/* Ensure Fieldnotes & Commons brand text is pure white on the ribbon */
+.navbar .site-brand-mark,
+.navbar .site-brand-mark span {
+  color: var(--site-ribbon-text) !important;
+}
+
+/* Bookshelf: harmonize quote, year heading, cover framing, and status badges */
+blockquote {
+  border-left: 3px solid var(--site-accent-page) !important;
+  padding-left: 1rem !important;
+}
+.books .cover {
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.books .cover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+.books .cover figcaption.finished,
+.books .cover figcaption.status-finished {
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.books .cover figcaption.reading,
+.books .cover figcaption.status-reading {
+  background-color: var(--site-accent-site) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.books .year {
+  color: var(--site-accent-page) !important;
+  font-weight: 600;
+  margin-top: 1.5rem;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
