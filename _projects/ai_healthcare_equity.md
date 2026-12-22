@@ -1,4 +1,4 @@
-﻿---
+---
 layout: page
 title: AI, Power, & Healthcare Equity
 description: International policy competition paper examining algorithmic decision-making, ethics, and equitable healthcare access.

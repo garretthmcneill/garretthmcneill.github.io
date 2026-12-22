@@ -1,4 +1,4 @@
-﻿---
+---
 layout: page
 title: Fieldnotes & Research Workflows
 description: Open templates for literature-review tracking, citation indexing, and academic project organization.
