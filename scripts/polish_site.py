@@ -195,6 +195,15 @@ a:hover,
 .shortcut-badge {
   display: none !important;
 }
+a.cta-primary,
+.btn.cta-primary,
+main a[href$=".pdf"],
+.hero-cta-row a[href*="cv" i],
+.hero-cta-row p > a:first-child {
+  background-color: #7c351e !important;
+  border: 1.5px solid #7c351e !important;
+  color: #f6c453 !important;
+}
 /* THEORISE-POLISH-END */
 """
 
@@ -253,6 +262,17 @@ def polish_html() -> int:
         if "</head>" in updated:
             updated = updated.replace("</head>", f"{style_tag}\n</head>", 1)
 
+        updated = re.sub(
+            r'(<a\b)([^>]*>)(?:\s*Read\s+the\s+CV\s*)(</a>)',
+            lambda m: (
+                m.group(1)
+                + (re.sub(r'class="([^"]*)"', r'class="\1 cta-primary"', m.group(2), count=1) if 'class="' in m.group(2) else ' class="cta-primary"' + m.group(2))
+                + "Read the CV"
+                + m.group(3)
+            ),
+            updated,
+            flags=re.I,
+        )
         if "scrubSearchHint" not in updated and "</body>" in updated:
             updated = updated.replace("</body>", POLISH_SCRIPT.strip() + "\n</body>", 1)
         if updated != text:
