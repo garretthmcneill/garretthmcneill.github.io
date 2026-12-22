@@ -24,10 +24,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an undergraduate researcher at The University of Alabama studying Psychology, Anthropology (health professions track), and Religious Studies. My work sits at the intersection of social science, clinical care, and legal advocacy—examining immigrant healthcare utilization, social networks, group trust, and minority legal prejudice.
+> *"Death and life are in the power of the tongue."* — Proverbs 18:21
 
-This site is a space for **science communication as public advocacy**: translating dense academic theory and empirical research into clear, practical, take-home-with-you takeaways. Every essay, book review, and research note follows a progressive structure so you can read at whatever depth you need—starting with the practical takeaway, then stepping down into the underlying mechanism, critical limits, and full source citations.
+I'm a college student at The University of Alabama studying psychology, anthropology, and religion. I spend my time looking at how immigrants get healthcare, how communities build trust, and how bias plays out in court.
 
-Beyond coursework and lab research, I am preparing for a joint J.D./M.S.W. pathway focused on trauma-informed clinical practice and systemic legal advocacy for immigrant communities. Browse my latest posts on the [blog](/blog/), or check the repositories for citations and project notes.
+I've noticed that researchers and people doing the actual work don't talk the same way. Good answers that could sit in someone's back pocket and actually help them end up buried in fancy writing nobody reads. The words we use decide who gets in the room and who gets left out.
+
+If a regular person can't use a paper, the work isn't finished. I built this site to strip research of its decorative prose so it is raw and useful for anyone. After graduation, I plan to attend law school and pursue a master's in social work at the same time to keep putting research to work for real people.
 
 <div class="hero-cta-row"><a href="/cv/" class="btn btn-sm hero-btn-primary">Read the CV</a><a href="/publications/" class="btn btn-sm hero-btn-outline">View Publications</a></div>
