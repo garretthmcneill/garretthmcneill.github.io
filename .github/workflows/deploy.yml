@@ -5031,6 +5031,62 @@ href*="cv"] {
             background-color: var(--site-accent-page) !important;
             color: #ffffff !important;
           }
+          /* PROJECTS-HORIZONTAL-CARDS */
+          .projects .row,
+          .projects .grid {
+            display: grid !important;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)) !important;
+            gap: 1.15rem !important;
+            align-items: stretch !important;
+          }
+          .projects .row > [class*="col-"],
+          .projects .grid > .grid-item {
+            width: 100% !important;
+            max-width: 100% !important;
+            flex: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+          }
+          .projects .card {
+            height: 100% !important;
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: stretch !important;
+            border: 1px solid rgba(184, 127, 20, 0.22) !important;
+            border-left: 4px solid #b87f14 !important;
+            border-radius: 0 8px 8px 0 !important;
+            background: #fffdf9 !important;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04) !important;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease !important;
+          }
+          .projects .card:hover {
+            transform: translateY(-2px) !important;
+            border-color: rgba(184, 127, 20, 0.55) !important;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08) !important;
+          }
+          .projects .card-body {
+            padding: 1.15rem 1.35rem !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: center !important;
+            gap: 0.35rem !important;
+          }
+          .projects .card-title {
+            font-size: 1.25rem !important;
+            line-height: 1.28 !important;
+            margin-bottom: 0.15rem !important;
+          }
+          .projects .card-text {
+            font-size: 0.98rem !important;
+            line-height: 1.5 !important;
+            margin-bottom: 0 !important;
+          }
+          @media (max-width: 640px) {
+            .projects .row,
+            .projects .grid {
+              grid-template-columns: 1fr !important;
+            }
+          }
           /* BLOG-CARD-TYPE-CAP */
           .post-list h1,
           .post-list h2,
