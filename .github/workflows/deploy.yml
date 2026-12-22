@@ -719,8 +719,8 @@ jobs:
               if pf.exists():
                   txt = pf.read_text(encoding="utf-8", errors="ignore")
                   orig = txt
-                  txt = re.sub(r'<tr[^>]*>[\s\S]*?(?:Google Gemini updates: Flash 1\.5|Displaying External Posts on Your al-folio Blog)[\s\S]*?</tr>', '', txt)
-                  txt = re.sub(r'<li[^>]*>[\s\S]*?(?:Google Gemini updates: Flash 1\.5|Displaying External Posts on Your al-folio Blog)[\s\S]*?</li>', '', txt)
+                  txt = re.sub(r'<tr\b[^>]*>(?:(?!</tr\b)[\s\S])*?(?:Google Gemini updates: Flash 1\.5|Displaying External Posts on Your al-folio Blog)(?:(?!</tr\b)[\s\S])*?</tr>', '', txt)
+                  txt = re.sub(r'<li\b[^>]*>(?:(?!</li\b)[\s\S])*?(?:Google Gemini updates: Flash 1\.5|Displaying External Posts on Your al-folio Blog)(?:(?!</li\b)[\s\S])*?</li>', '', txt)
                   if txt != orig:
                       pf.write_text(txt, encoding="utf-8")
                       print(f"[polish] Filtered starter posts in {page_file}")
