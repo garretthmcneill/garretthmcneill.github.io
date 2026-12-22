@@ -969,6 +969,28 @@ hero-btn-outline:          # STRIP-CTRL-K-HTML
               if new_txt != txt:
                   html_path.write_text(new_txt, encoding="utf-8")
 hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
+          /* NAVBAR-LOGO-SCALE */
+          nav.navbar .navbar-brand,
+          header .navbar-brand,
+          a.navbar-brand {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.45rem !important;
+            font-size: 1.42rem !important;
+            line-height: 1 !important;
+            font-weight: 700 !important;
+            letter-spacing: -0.02em !important;
+            padding-top: 0.15rem !important;
+            padding-bottom: 0.15rem !important;
+          }
+          nav.navbar .navbar-brand svg,
+          nav.navbar .navbar-brand img,
+          header .navbar-brand svg,
+          header .navbar-brand img {
+            height: 1.65rem !important;
+            width: auto !important;
+            flex-shrink: 0 !important;
+          }
           /* BOOKSHELF-RIBBON-HARD-OVERRIDE */
           .bookshelf figure > div:last-child,
           .bookshelf figure > span:last-child,
@@ -2606,6 +2628,28 @@ hero-btn-outline:          # STRIP-CTRL-K-HTML
               if new_txt != txt:
                   html_path.write_text(new_txt, encoding="utf-8")
 hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
+          /* NAVBAR-LOGO-SCALE */
+          nav.navbar .navbar-brand,
+          header .navbar-brand,
+          a.navbar-brand {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.45rem !important;
+            font-size: 1.42rem !important;
+            line-height: 1 !important;
+            font-weight: 700 !important;
+            letter-spacing: -0.02em !important;
+            padding-top: 0.15rem !important;
+            padding-bottom: 0.15rem !important;
+          }
+          nav.navbar .navbar-brand svg,
+          nav.navbar .navbar-brand img,
+          header .navbar-brand svg,
+          header .navbar-brand img {
+            height: 1.65rem !important;
+            width: auto !important;
+            flex-shrink: 0 !important;
+          }
           /* BOOKSHELF-RIBBON-HARD-OVERRIDE */
           .bookshelf figure > div:last-child,
           .bookshelf figure > span:last-child,
@@ -5446,6 +5490,28 @@ ht: 700 !important;
             color: #5c534a !important;
             font-size: 0.95rem !important;
             margin-top: 0.5rem !important;
+          }
+          /* NAVBAR-LOGO-SCALE */
+          nav.navbar .navbar-brand,
+          header .navbar-brand,
+          a.navbar-brand {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 0.45rem !important;
+            font-size: 1.42rem !important;
+            line-height: 1 !important;
+            font-weight: 700 !important;
+            letter-spacing: -0.02em !important;
+            padding-top: 0.15rem !important;
+            padding-bottom: 0.15rem !important;
+          }
+          nav.navbar .navbar-brand svg,
+          nav.navbar .navbar-brand img,
+          header .navbar-brand svg,
+          header .navbar-brand img {
+            height: 1.65rem !important;
+            width: auto !important;
+            flex-shrink: 0 !important;
           }
           /* BOOKSHELF-RIBBON-HARD-OVERRIDE */
           .bookshelf figure > div:last-child,
