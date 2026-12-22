@@ -433,6 +433,16 @@ jobs:
             padding-bottom: 0.35rem !important;
             margin: 1.75rem 0 1.25rem !important;
           }
+          /* BOOKSHELF-QUOTE-OVERRIDE */
+          main blockquote,
+          article blockquote,
+          .post blockquote,
+          .content blockquote,
+          blockquote.blockquote {
+            border-left-color: var(--site-accent-page) !important;
+            border-left-width: 3px !important;
+            background-color: rgba(31, 111, 120, 0.04) !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
