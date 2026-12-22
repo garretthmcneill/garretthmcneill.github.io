@@ -132,6 +132,9 @@ jobs:
           )
           for html_file in Path("_site").rglob("*.html"):
               text = html_file.read_text(encoding="utf-8", errors="ignore")
+              text = re.sub(r'<a\b[^>]*class="(?![^"]*site-brand-mark)[^"]*navbar-brand[^"]*"[^>]*>.*?</a>', '', text, flags=re.DOTALL)
+          for html_file in Path("_site").rglob("*.html"):
+              text = html_file.read_text(encoding="utf-8", errors="ignore")
               if "site-brand-mark" in text:
                   continue
               updated, count = re.subn(
