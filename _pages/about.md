@@ -26,10 +26,8 @@ latest_posts:
 
 > *"Death and life are in the power of the tongue."* — Proverbs 18:21
 
-I'm a college student at The University of Alabama studying psychology, anthropology, and religion. I spend my time looking at how immigrants get healthcare, how communities build trust, and how bias plays out in court.
+I'm a college student at The University of Alabama studying psychology, anthropology, and religion. I spend my time looking at how immigrants get healthcare, how communities build trust, and how bias plays out in court. In every one of those spaces, the gap between the people who have answers and the people who need them comes down to how we talk.
 
-I've noticed that researchers and people doing the actual work don't talk the same way. Good answers that could sit in someone's back pocket and actually help them end up buried in fancy writing nobody reads. The words we use decide who gets in the room and who gets left out.
-
-If a regular person can't use a paper, the work isn't finished. I built this site to strip research of its decorative prose so it is raw and useful for anyone. After graduation, I plan to attend law school and pursue a master's in social work at the same time to keep putting research to work for real people.
+Nowhere is that clearer than in how we talk about mental health. One side hands you a platitude that misses you completely; the other hides behind scores and codes until you wonder if you're even sick enough to count. Language shapes whether you feel human or exiled, long before a doctor or a judge ever gets involved. If someone can't pick up an academic work and actually use it, the job isn't done. Health research shouldn't be written for people who aren't sick, and the law shouldn't need a translator. I built this site to cut the decorative prose so what's left is plain, raw, and ready to use.
 
 <div class="hero-cta-row"><a href="/cv/" class="btn btn-sm hero-btn-primary">Read the CV</a><a href="/publications/" class="btn btn-sm hero-btn-outline">View Publications</a></div>
