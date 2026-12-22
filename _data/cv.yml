@@ -1,189 +1,105 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Garrett McNeill
+  location: Tuscaloosa, AL
+  email: ghmcneill@crimson.ua.edu
+  phone: (901) 258-4667
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
-
+      username: garretthmcneill
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+    summary:
+      - Undergraduate researcher in psychology, anthropology, and religious studies, working across social-cognition, social-network, and clinical-community settings to examine how cultural and religious context shapes psychological distress and help-seeking.
+    education:
+      - institution: University of Alabama, Tuscaloosa
+        area: Psychology, Anthropology (Health Professions), Religious Studies, & Randall Research Scholars Program
+        degree: BS / BA / Minor
+        location: Tuscaloosa, AL
+        date: Expected May 2028
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+          - BS Psychology · BA Anthropology (Health Professions) · BA Religious Studies · Minor in Randall Research Scholars Program.
+          - 4.0 GPA.
+    research_experience:
+      - company: Human Behavioral Ecology Research Group (HBERG), University of Alabama
+        position: Research Assistant (PI: Dr. Christopher Lynn, Department of Anthropology)
+        location: Tuscaloosa, AL
+        date: Spring 2026–present
         highlights:
-          - Description 1.
-          - Description 2.
-
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+          - Lynn’s lab studies allostatic niche construction, examining how rituals as culturally constructed regulatory environments shape stress, dissociation, and immunity.
+          - Independently designing an international-student network pilot; directing New Immigrant Survey analysis of how religious involvement, premigration harm, language access, and insurance shape health and congregation-based versus formal care among former-Soviet Orthodox immigrants.
+      - company: Hart Lab, University of Alabama
+        position: Research Assistant (PI: Dr. William Peter Hart, Department of Psychology)
+        location: Tuscaloosa, AL
+        date: Fall 2025–Spring 2026
         highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+          - Hart's research centers on social cognition and attitudes, examining how personality, language, and motivation shape information-seeking and social judgment.
+          - Primary research assistant in designing a 2×2 factorial experiment testing whether feedback type and exposure frequency shift Christian attitudes toward atheists via identity-signaling (URCA poster, 2026).
+      - company: Flexa Lab, University of Alabama
+        position: Research Assistant (PI: Dr. Alexa Tullett, Department of Psychology)
+        location: Tuscaloosa, AL
+        date: Fall 2024–Spring 2026
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+          - Tullett's lab studies how people form and revise beliefs across political, religious, and scientific domains, with a focus on open science and replication.
+          - Contributed to Add Health analysis of arrest and incarceration among sexual minorities (Stephens et al. 2025, published), and a CREP replication of the illusory truth effect.
+    clinical_and_community_experience:
+      - company: UA Project HEALTH
+        position: Healthy Minds Intern (Informal Track)
+        location: Tuscaloosa, AL
+        date: Fall 2026–present
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+          - Campus peer outreach delivering psychoeducation and reducing mental health help-seeking stigma through direct one-on-one contact with students under the Informal Track.
+          - Contributing to External Programming, a cross-branch effort delivering health presentations and tabling for student organizations and academic groups.
+      - company: Youth Villages — Bill's Place
+        position: Residential Treatment Center Intern
+        date: May–July 2026
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+          - Intensive secure-facility placement at a Joint Commission-accredited residential treatment center, using the Re-ED model with Evidentiary Family Restoration and Collaborative Problem Solving.
+          - Clinical activities included youth processing, Treatment Team meetings, group therapy observation, milieu-based intervention, and behavior management, with weekly clinical supervision. CPI Nonviolent Crisis Intervention certified.
+      - company: Whitfield Regional Hospital — Rural Health Education Experience
+        position: Clinical Observer and Community Health Project Lead
+        location: Demopolis, AL
+        date: May 2026
+        highlights:
+          - UAB Heersink School of Medicine rural rotation at a critical access hospital serving the Alabama Black Belt, spanning ICU, med-surg, ER, and adult psychiatry.
+          - Community health project: pediatric play-hospital design and pre/post attitudinal study at Westside Elementary School; Innovate Alabama grant in progress.
+    publications_and_scholarship:
+      - bullet: "Peer-Reviewed: Stephens, C., Williams, A., Reed, A., McNeill, G., and Moore, T. (2025). Sexual Minority Persons' Life Course Experiences with Arrest and Incarceration. Journal of Science and Health at The University of Alabama."
+      - bullet: "Conference Presentation: McNeill, G., Hall, B., and Hart, W. (2026, April). Prejudice as identity-signaling: Differential effects of social and personal feedback on Christian attitudes toward atheists. Poster, URCA Conference, University of Alabama, Tuscaloosa, AL."
+      - bullet: "Editorial: Assistant Editor, Journal of Science and Health at The University of Alabama (JOSHUA) · Fall 2026–present. Editorial role at an interdisciplinary research journal written, edited, and published by University of Alabama undergraduates."
+    honors:
+      - bullet: Psi Chi · International Honor Society in Psychology · 2025–present
+    leadership_and_involvement:
+      - company: Honors College Advisory Board
+        position: Randall Research Scholars Program Representative
+        date: Fall 2026–present
+        highlights:
+          - Represent the Randall Research Scholars Program on a council of one representative per Honors College program, meeting monthly with the Dean to deliver program updates, foster a better-informed cross-program community, and raise concerns.
+      - company: Friends of MSF — UA Chapter
+        position: Sponsorship Chair
+        date: Fall 2026–present
+        highlights:
+          - Lead sponsorship outreach to local businesses and clinics, securing monetary donations for the chapter’s quota for the broader MSF organization and travel funds for its summer medical volunteer trip to Nepal, plus health-related goods for distribution there.
+      - company: UA Project HEALTH — Quality Improvement Council
+        position: Council Member
+        date: Fall 2026–present
+        highlights:
+          - Member of an approximately ten-person leadership council strengthening the organization’s internal operations. Independently evaluate five shifts each semester to uphold service quality and propose improvements to materials, requirements, and delivery.
+      - company: Randall Research Scholars Program
+        position: Intramural Chair
+        date: Fall 2026–present
+        highlights:
+          - Coordinate intramural sports for the Randall Research Scholars Program, the oldest interdisciplinary undergraduate research program in the United States (UA Honors College), fielding teams across 10 sports each year. Manage team registration, rosters, and player eligibility, and coordinate scheduling with UA Sport Programs.
+      - company: Bama FundRavers
+        position: Marketing Co-Chair
+        date: Fall 2026–present
+        highlights:
+          - Develop and execute marketing strategy for a volunteer-run nonprofit routing Tuscaloosa nightlife proceeds to community causes (90% of cover charges to partnered organizations), coordinating promotional content, venue partnerships, and social media outreach to grow turnout and expand the group's donor base each semester.
+      - company: Tuscaloosa Premier 1,000 (TP1K)
+        position: Board Member · Incoming Co-Director
+        date: Spring 2026–present
+        highlights:
+          - Help lead a student giving circle where members pool gifts and vote on local nonprofit grants. Contributed to deliberation behind the inaugural $4,200 award to The House Tuscaloosa. Represented TP1K in the SGA-led United Way campaign ($25,000 in five days).
+      - company: YoungLife Tuscaloosa
+        position: Volunteer Leader
+        date: Spring 2025–present
+        highlights:
+          - Three-year relational ministry with an assigned cohort of high school students at American Christian Academy, Tuscaloosa, accompanying them from sophomore through senior year. Meets weekly with students in their natural environments and at group gatherings, developing discussion content on faith, identity, and meaning-making.
