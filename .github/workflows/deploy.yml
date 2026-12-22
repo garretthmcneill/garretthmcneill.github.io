@@ -600,6 +600,53 @@ jobs:
             align-items: baseline !important;
             gap: 0.75rem !important;
           }
+          /* PUBS-POLISH-V2 */
+          .publications h2.bibliography-year,
+          .bibliography .year {
+            color: var(--site-accent-page) !important;
+            text-align: left !important;
+            border-bottom: 1px solid rgba(31, 111, 120, 0.22) !important;
+            padding-bottom: 0.35rem !important;
+            margin: 1.5rem 0 1rem !important;
+            font-weight: 700 !important;
+          }
+          .publications ol.bibliography li,
+          .bibliography > li {
+            padding: 1.1rem 0 !important;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+          }
+          .publications ol.bibliography li:last-child,
+          .bibliography > li:last-child {
+            border-bottom: none !important;
+          }
+          .publications .title {
+            font-weight: 700 !important;
+            color: var(--global-text-color) !important;
+          }
+          .publications .author a,
+          .publications .author {
+            text-decoration: none !important;
+          }
+          .publications .author a:hover {
+            text-decoration: underline !important;
+            color: var(--site-accent-page) !important;
+          }
+          .publications .abbr .badge {
+            min-width: 5.5rem !important;
+            text-align: center !important;
+            letter-spacing: 0.03em !important;
+          }
+          input#bibsearch,
+          .publications input[type="text"] {
+            border-color: rgba(31, 111, 120, 0.35) !important;
+            border-radius: 6px !important;
+          }
+          input#bibsearch:focus,
+          .publications input[type="text"]:focus {
+            outline: none !important;
+            border-color: var(--site-accent-page) !important;
+            box-shadow: 0 0 0 3px rgba(31, 111, 120, 0.14) !important;
+          }
           .publications .abbr .badge,
           .badge.badge-pill {
             background-color: var(--site-accent-page) !important;
