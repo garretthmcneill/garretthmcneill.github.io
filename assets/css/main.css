@@ -11,3 +11,55 @@ button[data-filter].active, button[data-filter]:hover, .filter-btn.active, .filt
 .hero-btn-primary:hover { opacity: 0.9 !important; color: #ffffff !important; text-decoration: none !important; }
 .hero-btn-outline { background-color: transparent !important; color: var(--site-accent-page) !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
 .hero-btn-outline:hover { background-color: rgba(31, 111, 120, 0.08) !important; text-decoration: none !important; }
+/* SITE-RIBBON-CORE */
+:root {
+  --site-ribbon-bg: #7c351e;
+  --site-ribbon-text: #ffffff;
+  --site-accent-page: #1f6f78;
+  --site-accent-soft: #5eead4;
+  --site-brand-rise: #f6c453;
+}
+html[data-theme="dark"] {
+  --site-ribbon-bg: #5c2616;
+  --site-accent-page: #4db6ac;
+}
+.navbar {
+  background-color: var(--site-ribbon-bg) !important;
+  border-bottom: none !important;
+}
+.navbar .nav-link,
+.navbar .navbar-nav .nav-item .nav-link,
+.navbar #light-toggle,
+.navbar .search-toggle,
+.navbar #search-toggle {
+  color: var(--site-ribbon-text) !important;
+}
+.navbar .nav-item.active .nav-link,
+.navbar .nav-link.active {
+  color: var(--site-accent-soft) !important;
+  border-bottom: 2px solid var(--site-accent-soft) !important;
+}
+.navbar .site-brand-mark,
+.navbar .site-brand-mark span {
+  color: var(--site-ribbon-text) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+.navbar .site-brand-mark span.brand-rise,
+.navbar .site-brand-mark i {
+  color: var(--site-brand-rise) !important;
+}
+.navbar > .navbar-brand:not(.site-brand-mark),
+.navbar .container > .navbar-brand:not(.site-brand-mark),
+.navbar .container-fluid > .navbar-brand:not(.site-brand-mark),
+.navbar-brand.title:not(.site-brand-mark) {
+  display: none !important;
+}
+a, .publications .abbr .badge, .badge {
+  color: var(--site-accent-page);
+}
+.publications .abbr .badge,
+.badge.badge-pill {
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+}
