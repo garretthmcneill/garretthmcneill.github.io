@@ -128,7 +128,7 @@ jobs:
           brand_html = (
               '<a class="navbar-brand site-brand-mark mr-auto" href="/">'
               '<i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i>'
-              '<span>Fieldnotes &amp; Commons</span></a>'
+              '<span>theo<span class="brand-rise">rise</span></span></a>'
           )
           for html_file in Path("_site").rglob("*.html"):
               text = html_file.read_text(encoding="utf-8", errors="ignore")
