@@ -20,21 +20,21 @@ cv:
           - 4.0 GPA.
     research_experience:
       - company: Human Behavioral Ecology Research Group (HBERG), University of Alabama
-        position: Research Assistant (PI: Dr. Christopher Lynn, Department of Anthropology)
+        position: "Research Assistant (PI: Dr. Christopher Lynn, Department of Anthropology)"
         location: Tuscaloosa, AL
         date: Spring 2026–present
         highlights:
           - Lynn’s lab studies allostatic niche construction, examining how rituals as culturally constructed regulatory environments shape stress, dissociation, and immunity.
           - Independently designing an international-student network pilot; directing New Immigrant Survey analysis of how religious involvement, premigration harm, language access, and insurance shape health and congregation-based versus formal care among former-Soviet Orthodox immigrants.
       - company: Hart Lab, University of Alabama
-        position: Research Assistant (PI: Dr. William Peter Hart, Department of Psychology)
+        position: "Research Assistant (PI: Dr. William Peter Hart, Department of Psychology)"
         location: Tuscaloosa, AL
         date: Fall 2025–Spring 2026
         highlights:
           - Hart's research centers on social cognition and attitudes, examining how personality, language, and motivation shape information-seeking and social judgment.
           - Primary research assistant in designing a 2×2 factorial experiment testing whether feedback type and exposure frequency shift Christian attitudes toward atheists via identity-signaling (URCA poster, 2026).
       - company: Flexa Lab, University of Alabama
-        position: Research Assistant (PI: Dr. Alexa Tullett, Department of Psychology)
+        position: "Research Assistant (PI: Dr. Alexa Tullett, Department of Psychology)"
         location: Tuscaloosa, AL
         date: Fall 2024–Spring 2026
         highlights:
@@ -60,7 +60,7 @@ cv:
         date: May 2026
         highlights:
           - UAB Heersink School of Medicine rural rotation at a critical access hospital serving the Alabama Black Belt, spanning ICU, med-surg, ER, and adult psychiatry.
-          - Community health project: pediatric play-hospital design and pre/post attitudinal study at Westside Elementary School; Innovate Alabama grant in progress.
+          - "Community health project: pediatric play-hospital design and pre/post attitudinal study at Westside Elementary School; Innovate Alabama grant in progress."
     publications_and_scholarship:
       - bullet: "Peer-Reviewed: Stephens, C., Williams, A., Reed, A., McNeill, G., and Moore, T. (2025). Sexual Minority Persons' Life Course Experiences with Arrest and Incarceration. Journal of Science and Health at The University of Alabama."
       - bullet: "Conference Presentation: McNeill, G., Hall, B., and Hart, W. (2026, April). Prejudice as identity-signaling: Differential effects of social and personal feedback on Christian attitudes toward atheists. Poster, URCA Conference, University of Alabama, Tuscaloosa, AL."
