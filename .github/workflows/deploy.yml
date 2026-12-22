@@ -867,6 +867,52 @@ jobs:
             background-color: var(--site-accent-page) !important;
             color: #ffffff !important;
           }
+          /* SOCIAL-STRIP-FIX */
+          .social,
+          .contact-icons,
+          .social-icons {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 0.9rem !important;
+            flex-wrap: wrap !important;
+          }
+          .social a,
+          .contact-icons a,
+          .social-icons a {
+            color: #7c351e !important;
+            fill: #7c351e !important;
+            text-decoration: none !important;
+            transition: color 0.15s ease, transform 0.15s ease !important;
+          }
+          .social a:hover,
+          .contact-icons a:hover,
+          .social-icons a:hover {
+            color: #b87f14 !important;
+            fill: #b87f14 !important;
+            transform: translateY(-1px) !important;
+          }
+          .social i,
+          .contact-icons i,
+          .social svg,
+          .contact-icons svg {
+            font-size: 1.55rem !important;
+            width: 1.55rem !important;
+            height: 1.55rem !important;
+          }
+          .social .cv-icon,
+          .contact-icons .cv-icon {
+            font-size: 1.05rem !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.04em !important;
+          }
+          .contact-note,
+          .social + p,
+          .contact-icons + p {
+            color: #5c534a !important;
+            font-size: 0.95rem !important;
+            margin-top: 0.5rem !important;
+          }
           """
           for target in Path("_site").rglob("main.css"):
               existing = target.read_text(encoding="utf-8", errors="ignore")
