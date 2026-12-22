@@ -354,6 +354,29 @@ html[data-theme="dark"] .publications h2.bibliography,
 html[data-theme="dark"] .publications .year {
   color: rgba(77, 182, 172, 0.6) !important;
 }
+
+/* CV: teal card left rail, teal headers, and bullet breathing room */
+.cv .card,
+.page .card.cv-card {
+  border-left: 3px solid var(--site-accent-page) !important;
+}
+.cv .card-title,
+.cv .card h2,
+.cv .card h3 {
+  color: var(--site-accent-page) !important;
+  font-weight: 600 !important;
+}
+.cv ul li {
+  margin-bottom: 0.35rem !important;
+}
+.cv ul ul li {
+  margin-bottom: 0.22rem !important;
+}
+.cv a:hover {
+  color: var(--site-accent-page) !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
