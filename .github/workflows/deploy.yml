@@ -750,9 +750,8 @@ jobs:
           print(f"[polish] Found {len(repo_pages)} repositories index page(s)")
           for repo_html in repo_pages:
               r_text = repo_html.read_text(encoding="utf-8", errors="ignore")
-              patched = 0
+              stats_state = {"patched": 0}
               def patch_stats_url(m):
-                  nonlocal patched
                   url = m.group(0)
                   if "title_color=" in url:
                       return url
@@ -766,7 +765,7 @@ jobs:
                   extra = f"{sep}title_color={title_c}{sep}icon_color={icon_c}{sep}text_color={text_c}{sep}bg_color={bg_c}{sep}border_color={border_c}"
                   if "/api/?" in url and "hide_rank=" not in url:
                       extra += f"{sep}hide_rank=true"
-                  patched += 1
+                  stats_state["patched"] += 1
                   return url + extra
 
               r_text = re.sub(
@@ -775,7 +774,7 @@ jobs:
                   r_text,
               )
               repo_html.write_text(r_text, encoding="utf-8")
-              print(f"[polish] Patched {patched} stats URL(s) in {repo_html}")
+              print(f"[polish] Patched {stats_state[\x27patched\x27]} stats URL(s) in {repo_html}")
 
           # 3. Homepage hero CTA buttons, portrait polish, & bookshelf CSS
           css = """
