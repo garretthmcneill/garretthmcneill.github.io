@@ -662,6 +662,27 @@ jobs:
               )
               cv_html.write_text(cv_text, encoding="utf-8")
 
+
+          # Recolor github-stats-extended.vercel.app cards to teal & hide rank ring
+          repo_html = Path("_site/repositories/index.html")
+          if repo_html.exists():
+              r_text = repo_html.read_text(encoding="utf-8", errors="ignore")
+              def patch_stats_url(m):
+                  url = m.group(0)
+                  if "title_color=" in url:
+                      return url
+                  is_dark = "theme=dark" in url
+                  title_c = "4db6ac" if is_dark else "1f6f78"
+                  icon_c  = "4db6ac" if is_dark else "1f6f78"
+                  text_c  = "e5e7eb" if is_dark else "2c3e50"
+                  bg_c    = "1f2428" if is_dark else "ffffff"
+                  border_c = "33414a" if is_dark else "e2e8f0"
+                  extra = f"&amp;title_color={title_c}&amp;icon_color={icon_c}&amp;text_color={text_c}&amp;bg_color={bg_c}&amp;border_color={border_c}"
+                  if "/api/?" in url and "hide_rank=" not in url:
+                      extra += "&amp;hide_rank=true"
+                  return url + extra
+              r_text = re.sub(r'https://github-stats-extended\.vercel\.app/api/(?:pin/)?\?[^"\'\s>]+', patch_stats_url, r_text)
+              repo_html.write_text(r_text, encoding="utf-8")
           # Strip public phone number and add Print/PDF button on /cv/
           cv_html = Path("_site/cv/index.html")
           if cv_html.exists():
