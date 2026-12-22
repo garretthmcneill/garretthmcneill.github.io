@@ -522,6 +522,46 @@ jobs:
             text-decoration: underline !important;
             text-underline-offset: 2px;
           }
+
+          /* CV header row + Download / Print PDF button */
+          .cv-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+          }
+          .cv-download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.38rem 0.85rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--site-accent-page) !important;
+            border: 1px solid var(--site-accent-page);
+            border-radius: 4px;
+            background: transparent;
+            cursor: pointer;
+            text-decoration: none !important;
+            transition: background-color 0.15s ease, color 0.15s ease;
+          }
+          .cv-download-btn:hover {
+            background-color: var(--site-accent-page) !important;
+            color: #ffffff !important;
+          }
+          @media print {
+            header, footer, #progress, .cv-download-btn, #back-to-top {
+              display: none !important;
+            }
+            body.fixed-top-nav {
+              padding-top: 0 !important;
+            }
+            .post article .card {
+              box-shadow: none !important;
+              break-inside: avoid;
+            }
+          }
           footer,
           .site-footer {
             border-top: 2px solid var(--site-accent-site);
@@ -575,6 +615,30 @@ jobs:
                   count=1,
                   flags=re.IGNORECASE,
               )
+              cv_html.write_text(cv_text, encoding="utf-8")
+
+          # Strip public phone number and add Print/PDF button on /cv/
+          cv_html = Path("_site/cv/index.html")
+          if cv_html.exists():
+              cv_text = cv_html.read_text(encoding="utf-8", errors="ignore")
+              # Remove phone number + preceding middle dot separator
+              cv_text = re.sub(r'\s*(?:·|&middot;)?\s*\(901\)\s*258-4667', '', cv_text)
+              # Add Download / Print PDF button alongside Curriculum Vitae H1
+              if 'cv-download-btn' not in cv_text:
+                  btn_html = (
+                      '<div class="cv-header-row">'
+                      r'\1'
+                      '<button type="button" class="cv-download-btn" onclick="window.print()">'
+                      '<i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download PDF'
+                      '</button></div>'
+                  )
+                  cv_text = re.sub(
+                      r'(<h1\b[^>]*class="[^"]*post-title[^"]*"[^>]*>.*?</h1>)',
+                      btn_html,
+                      cv_text,
+                      count=1,
+                      flags=re.IGNORECASE | re.DOTALL,
+                  )
               cv_html.write_text(cv_text, encoding="utf-8")
 
           # Recolor GitHub stat/repo cards to match page teal and hide the rank ring on /repositories/
