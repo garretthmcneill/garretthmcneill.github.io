@@ -93,14 +93,13 @@
 .highlight .vi {
   color: #008080;
 } /* Name.Variable.Instance */ /* Literal.Number.Integer.Long */
-
-
 /* Global two-accent system: burnt sienna/orange (site chrome) + teal (page elements) */
 :root {
   --site-ribbon-bg: #7c351e;
   --site-ribbon-text: #ffffff;
   --site-accent-site: #c85a17;
   --site-accent-page: #1f6f78;
+  --site-accent-active-line: #5eead4;
   --site-accent-ring: rgba(31, 111, 120, 0.28);
   --global-theme-color: var(--site-accent-page);
 }
@@ -110,19 +109,56 @@ body.dark-theme {
   --site-ribbon-text: #ffffff;
   --site-accent-site: #f08a4b;
   --site-accent-page: #4db6ac;
+  --site-accent-active-line: #99f6e4;
   --site-accent-ring: rgba(77, 182, 172, 0.35);
 }
+
+/* Crisp white ribbon chrome + icons */
+.navbar,
 .navbar.fixed-top,
 .site-ribbon {
-  background-color: var(--site-ribbon-bg);
-  color: var(--site-ribbon-text);
+  background-color: var(--site-ribbon-bg) !important;
+  color: var(--site-ribbon-text) !important;
 }
-.navbar.fixed-top a,
-.navbar.fixed-top .navbar-brand,
-.navbar.fixed-top .nav-link,
-.site-ribbon a {
-  color: var(--site-ribbon-text);
+.navbar a,
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .navbar-toggler,
+.navbar i,
+.navbar svg,
+.site-ribbon a,
+#search-toggle,
+#light-toggle {
+  color: var(--site-ribbon-text) !important;
 }
+
+/* Teal underline on selected / active page */
+.navbar .nav-item.active > .nav-link,
+.navbar .nav-link.active,
+.navbar .nav-link[aria-current="page"] {
+  color: var(--site-ribbon-text) !important;
+  border-bottom: 2px solid var(--site-accent-active-line);
+  padding-bottom: 0.25rem;
+}
+
+/* Top-left brand mark */
+.navbar .site-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Name & matching display headers in teal */
+h1.post-title,
+.post-header h1,
+.post .header-bar h1 {
+  color: var(--site-accent-page) !important;
+}
+
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
