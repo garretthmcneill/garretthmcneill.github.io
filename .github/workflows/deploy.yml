@@ -969,6 +969,101 @@ hero-btn-outline:          # STRIP-CTRL-K-HTML
               if new_txt != txt:
                   html_path.write_text(new_txt, encoding="utf-8")
 hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
+          /* SITE-TYPE-BALANCE */
+          :root {
+            --site-accent-page: #b87f14 !important;
+            --global-theme-color: #b87f14 !important;
+            --global-hover-color: #8f600b !important;
+          }
+          body .container,
+          header .container,
+          nav.navbar .container,
+          footer .container {
+            max-width: 1180px !important;
+            width: min(94vw, 1180px) !important;
+          }
+          html,
+          body {
+            font-size: 1.08rem !important;
+            line-height: 1.68 !important;
+          }
+          .post p,
+          .post article p,
+          .post li,
+          .news td,
+          .cv li,
+          .cv p {
+            font-size: 1.08rem !important;
+            line-height: 1.68 !important;
+          }
+          .post h1,
+          .post .post-title {
+            font-size: clamp(2.05rem, 2.8vw, 2.5rem) !important;
+            line-height: 1.18 !important;
+          }
+          .post h2,
+          .news h2,
+          .publications h2,
+          .repositories h2 {
+            font-size: 1.45rem !important;
+            line-height: 1.3 !important;
+          }
+          .post-list h1,
+          .post-list h2,
+          .post-list h3,
+          .post-list .post-title,
+          .post-list .post-title a,
+          .projects .card-title {
+            font-size: 1.25rem !important;
+            line-height: 1.3 !important;
+          }
+          .post blockquote {
+            font-size: 1.08rem !important;
+            line-height: 1.6 !important;
+          }
+          .hero-cta-row {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 0.9rem !important;
+            margin: 0.75rem 0 2rem !important;
+          }
+          .hero-cta-row .btn,
+          .hero-cta-row a.btn,
+          .cv .btn,
+          .cv a[href$=".pdf"] {
+            font-size: 1.08rem !important;
+            line-height: 1.2 !important;
+            font-weight: 600 !important;
+            padding: 0.72rem 1.4rem !important;
+            border-radius: 7px !important;
+            min-height: 2.85rem !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+          }
+          .hero-cta-row .btn-primary,
+          .hero-cta-row a[href*="cv"],
+          .cv .btn,
+          .cv a[href$=".pdf"] {
+            background-color: #7c351e !important;
+            border: 1.5px solid #7c351e !important;
+            color: #f6c453 !important;
+          }
+          .hero-cta-row .btn:not(.btn-primary),
+          .hero-cta-row a.btn:not(.btn-primary) {
+            background-color: #fffdf9 !important;
+            border: 1.5px solid #b87f14 !important;
+            color: #8f600b !important;
+          }
+          .post-meta,
+          .post-summary,
+          .projects .card-text,
+          .news table td:first-child,
+          footer {
+            font-size: 0.98rem !important;
+            line-height: 1.55 !important;
+          }
           """
 
           marker_start = "/* Global two-accent system:"
@@ -2499,6 +2594,101 @@ hero-btn-outline:          # STRIP-CTRL-K-HTML
               if new_txt != txt:
                   html_path.write_text(new_txt, encoding="utf-8")
 hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
+          /* SITE-TYPE-BALANCE */
+          :root {
+            --site-accent-page: #b87f14 !important;
+            --global-theme-color: #b87f14 !important;
+            --global-hover-color: #8f600b !important;
+          }
+          body .container,
+          header .container,
+          nav.navbar .container,
+          footer .container {
+            max-width: 1180px !important;
+            width: min(94vw, 1180px) !important;
+          }
+          html,
+          body {
+            font-size: 1.08rem !important;
+            line-height: 1.68 !important;
+          }
+          .post p,
+          .post article p,
+          .post li,
+          .news td,
+          .cv li,
+          .cv p {
+            font-size: 1.08rem !important;
+            line-height: 1.68 !important;
+          }
+          .post h1,
+          .post .post-title {
+            font-size: clamp(2.05rem, 2.8vw, 2.5rem) !important;
+            line-height: 1.18 !important;
+          }
+          .post h2,
+          .news h2,
+          .publications h2,
+          .repositories h2 {
+            font-size: 1.45rem !important;
+            line-height: 1.3 !important;
+          }
+          .post-list h1,
+          .post-list h2,
+          .post-list h3,
+          .post-list .post-title,
+          .post-list .post-title a,
+          .projects .card-title {
+            font-size: 1.25rem !important;
+            line-height: 1.3 !important;
+          }
+          .post blockquote {
+            font-size: 1.08rem !important;
+            line-height: 1.6 !important;
+          }
+          .hero-cta-row {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 0.9rem !important;
+            margin: 0.75rem 0 2rem !important;
+          }
+          .hero-cta-row .btn,
+          .hero-cta-row a.btn,
+          .cv .btn,
+          .cv a[href$=".pdf"] {
+            font-size: 1.08rem !important;
+            line-height: 1.2 !important;
+            font-weight: 600 !important;
+            padding: 0.72rem 1.4rem !important;
+            border-radius: 7px !important;
+            min-height: 2.85rem !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+          }
+          .hero-cta-row .btn-primary,
+          .hero-cta-row a[href*="cv"],
+          .cv .btn,
+          .cv a[href$=".pdf"] {
+            background-color: #7c351e !important;
+            border: 1.5px solid #7c351e !important;
+            color: #f6c453 !important;
+          }
+          .hero-cta-row .btn:not(.btn-primary),
+          .hero-cta-row a.btn:not(.btn-primary) {
+            background-color: #fffdf9 !important;
+            border: 1.5px solid #b87f14 !important;
+            color: #8f600b !important;
+          }
+          .post-meta,
+          .post-summary,
+          .projects .card-text,
+          .news table td:first-child,
+          footer {
+            font-size: 0.98rem !important;
+            line-height: 1.55 !important;
+          }
           """
           core_t          # STRIP-CTRL-K-HTML
           import re
@@ -5232,6 +5422,101 @@ ht: 700 !important;
             color: #5c534a !important;
             font-size: 0.95rem !important;
             margin-top: 0.5rem !important;
+          }
+          /* SITE-TYPE-BALANCE */
+          :root {
+            --site-accent-page: #b87f14 !important;
+            --global-theme-color: #b87f14 !important;
+            --global-hover-color: #8f600b !important;
+          }
+          body .container,
+          header .container,
+          nav.navbar .container,
+          footer .container {
+            max-width: 1180px !important;
+            width: min(94vw, 1180px) !important;
+          }
+          html,
+          body {
+            font-size: 1.08rem !important;
+            line-height: 1.68 !important;
+          }
+          .post p,
+          .post article p,
+          .post li,
+          .news td,
+          .cv li,
+          .cv p {
+            font-size: 1.08rem !important;
+            line-height: 1.68 !important;
+          }
+          .post h1,
+          .post .post-title {
+            font-size: clamp(2.05rem, 2.8vw, 2.5rem) !important;
+            line-height: 1.18 !important;
+          }
+          .post h2,
+          .news h2,
+          .publications h2,
+          .repositories h2 {
+            font-size: 1.45rem !important;
+            line-height: 1.3 !important;
+          }
+          .post-list h1,
+          .post-list h2,
+          .post-list h3,
+          .post-list .post-title,
+          .post-list .post-title a,
+          .projects .card-title {
+            font-size: 1.25rem !important;
+            line-height: 1.3 !important;
+          }
+          .post blockquote {
+            font-size: 1.08rem !important;
+            line-height: 1.6 !important;
+          }
+          .hero-cta-row {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 0.9rem !important;
+            margin: 0.75rem 0 2rem !important;
+          }
+          .hero-cta-row .btn,
+          .hero-cta-row a.btn,
+          .cv .btn,
+          .cv a[href$=".pdf"] {
+            font-size: 1.08rem !important;
+            line-height: 1.2 !important;
+            font-weight: 600 !important;
+            padding: 0.72rem 1.4rem !important;
+            border-radius: 7px !important;
+            min-height: 2.85rem !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+          }
+          .hero-cta-row .btn-primary,
+          .hero-cta-row a[href*="cv"],
+          .cv .btn,
+          .cv a[href$=".pdf"] {
+            background-color: #7c351e !important;
+            border: 1.5px solid #7c351e !important;
+            color: #f6c453 !important;
+          }
+          .hero-cta-row .btn:not(.btn-primary),
+          .hero-cta-row a.btn:not(.btn-primary) {
+            background-color: #fffdf9 !important;
+            border: 1.5px solid #b87f14 !important;
+            color: #8f600b !important;
+          }
+          .post-meta,
+          .post-summary,
+          .projects .card-text,
+          .news table td:first-child,
+          footer {
+            font-size: 0.98rem !important;
+            line-height: 1.55 !important;
           }
           """
           for target in Pat          # STRIP-CTRL-K-HTML
