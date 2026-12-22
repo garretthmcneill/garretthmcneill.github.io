@@ -732,3 +732,38 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
+- name: Hide starter external demo posts on homepage and /blog/
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          for page_file in ("_site/index.html", "_site/blog/index.html"):
+              pf = Path(page_file)
+              if pf.exists():
+                  txt = pf.read_text(encoding="utf-8", errors="ignore")
+                  txt = re.sub(r'<tr[^>]*>[\s\S]*?(?:Google Gemini updates: Flash 1\.5|Displaying External Posts on Your al-folio Blog)[\s\S]*?</tr>', '', txt)
+                  txt = re.sub(r'<li[^>]*>[\s\S]*?(?:Google Gemini updates: Flash 1\.5|Displaying External Posts on Your al-folio Blog)[\s\S]*?</li>', '', txt)
+                  pf.write_text(txt, encoding="utf-8")
+          PY
+- name: Inject homepage hero CTA and portrait polish CSS
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          css = """
+          /* Homepage hero CTA buttons & portrait polish */
+          .profile img { border-radius: 6px !important; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important; }
+          .profile .more-info { font-family: inherit !important; font-size: 0.85rem !important; color: var(--global-text-color-light) !important; margin-top: 0.5rem !important; }
+          .hero-cta-row { display: flex !important; flex-wrap: wrap !important; gap: 0.75rem !important; margin: 1.25rem 0 1.5rem !important; }
+          .hero-btn-primary { background-color: var(--site-accent-page) !important; color: #ffffff !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
+          .hero-btn-primary:hover { opacity: 0.9 !important; color: #ffffff !important; text-decoration: none !important; }
+          .hero-btn-outline { background-color: transparent !important; color: var(--site-accent-page) !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
+          .hero-btn-outline:hover { background-color: rgba(31, 111, 120, 0.08) !important; text-decoration: none !important; }
+          """
+          for target in Path("_site").rglob("*.css"):
+              if target.name == "main.css":
+                  t = target.read_text(encoding="utf-8", errors="ignore")
+                  if "Homepage hero CTA buttons" not in t:
+                      target.write_text(t + css, encoding="utf-8")
+          PY

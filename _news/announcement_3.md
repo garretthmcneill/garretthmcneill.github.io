@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-11-01 12:00:00-0600
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Co-authoring an international policy paper on **AI, Power, & Healthcare Equity** under faculty mentorship.
