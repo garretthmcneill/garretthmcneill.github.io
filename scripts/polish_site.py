@@ -263,12 +263,12 @@ def polish_html() -> int:
             updated = updated.replace("</head>", f"{style_tag}\n</head>", 1)
 
         updated = re.sub(
-            r'(<a\b)([^>]*>)(?:\s*Read\s+the\s+CV\s*)(</a>)',
+            r'(<(?:a|button)\b)([^>]*>)([\s\S]*?Read\s+the\s+CV[\s\S]*?)(</(?:a|button)>)',
             lambda m: (
                 m.group(1)
                 + (re.sub(r'class="([^"]*)"', r'class="\1 cta-primary"', m.group(2), count=1) if 'class="' in m.group(2) else ' class="cta-primary"' + m.group(2))
-                + "Read the CV"
                 + m.group(3)
+                + m.group(4)
             ),
             updated,
             flags=re.I,
