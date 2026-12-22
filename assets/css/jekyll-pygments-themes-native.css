@@ -109,3 +109,44 @@
 .highlight .vi {
   color: #40ffff;
 } /* Name.Variable.Instance */ /* Literal.Number.Integer.Long */
+
+
+/* Global two-accent system: burnt sienna/orange (site chrome) + teal (page elements) */
+:root {
+  --site-ribbon-bg: #7c351e;
+  --site-ribbon-text: #ffffff;
+  --site-accent-site: #c85a17;
+  --site-accent-page: #1f6f78;
+  --site-accent-ring: rgba(31, 111, 120, 0.28);
+  --global-theme-color: var(--site-accent-page);
+}
+html[data-theme="dark"],
+body.dark-theme {
+  --site-ribbon-bg: #5c2616;
+  --site-ribbon-text: #ffffff;
+  --site-accent-site: #f08a4b;
+  --site-accent-page: #4db6ac;
+  --site-accent-ring: rgba(77, 182, 172, 0.35);
+}
+.navbar.fixed-top,
+.site-ribbon {
+  background-color: var(--site-ribbon-bg);
+  color: var(--site-ribbon-text);
+}
+.navbar.fixed-top a,
+.navbar.fixed-top .navbar-brand,
+.navbar.fixed-top .nav-link,
+.site-ribbon a {
+  color: var(--site-ribbon-text);
+}
+footer,
+.site-footer {
+  border-top: 2px solid var(--site-accent-site);
+}
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid var(--site-accent-page);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--site-accent-ring);
+}
