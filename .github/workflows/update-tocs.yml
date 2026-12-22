@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth: 0 # OR "2" -> To retrieve the preceding commit.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
 
@@ -37,16 +37,16 @@ jobs:
         env:
           ALL_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
         run: |
-          curl https://raw.githubusercontent.com/george-gca/github-markdown-toc/main/gh-md-toc -o gh-md-toc
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/george-gca/github-markdown-toc/main/gh-md-toc -o gh-md-toc
           chmod a+x gh-md-toc
           for file in ${ALL_CHANGED_FILES}; do
-            # Check if the file is a markdown file
             if [[ "$file" != *.md ]]; then
               continue
             fi
-            ./gh-md-toc --indent 2 --insert --no-backup --hide-footer $file
+            ./gh-md-toc --indent 2 --insert --no-backup --hide-footer "$file"
           done
-          rm gh-md-toc
+          rm -f gh-md-toc
 
       # gh-md-toc and Prettier disagree about escaping in link text: the TOC
       # generator emits `_config.yml` where Prettier requires `\_config.yml`.
@@ -56,11 +56,7 @@ jobs:
         env:
           ALL_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
         run: |
-          # `npm ci` installs from the lockfile and does not touch package.json or
-          # package-lock.json. `npm install --save-dev` would rewrite the caret
-          # ranges to exact pins and upgrade them, and because the auto-commit step
-          # below sets no file_pattern (default `.`), those dependency changes would
-          # be committed to main under the message "Auto update markdown TOC".
+          set -euo pipefail
           npm ci
           for file in ${ALL_CHANGED_FILES}; do
             if [[ "$file" != *.md ]]; then
