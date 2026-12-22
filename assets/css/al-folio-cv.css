@@ -1,13 +1,1 @@
 p.location{font-size:.7rem;white-space:nowrap}div.list-group{display:flex;flex-wrap:wrap;flex-direction:column;align-items:flex-start;margin-bottom:2rem}a.anchor{display:block;position:relative;top:-50px;visibility:hidden}ul.timeline{margin-top:2rem;margin-bottom:2rem}ul.timeline li{position:relative;min-height:2.2rem;color:var(--global-text-color);list-style-position:inside}ul.timeline li::before{content:"";min-height:2.5rem;width:1px;background:var(--global-text-color);margin:0;padding:0;position:absolute;left:2px;top:-0.5rem}
-/* Bookshelf filter buttons */
-.bookshelf-filters, .filter-buttons { display: flex !important; flex-wrap: wrap !important; gap: 0.45rem !important; margin: 0.5rem 0 0.75rem !important; }
-button[data-filter], .filter-btn { background: transparent !important; color: var(--site-accent-page) !important; border: 1px solid #cbd5e1 !important; border-radius: 999px !important; padding: 0.25rem 0.85rem !important; font-size: 0.85rem !important; cursor: pointer !important; }
-button[data-filter].active, button[data-filter]:hover, .filter-btn.active, .filter-btn:hover { background: var(--site-accent-page) !important; color: #ffffff !important; border-color: var(--site-accent-page) !important; }
-/* Homepage hero CTA buttons & portrait polish */
-.profile img { border-radius: 6px !important; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important; }
-.profile .more-info { font-family: inherit !important; font-size: 0.85rem !important; color: var(--global-text-color-light) !important; margin-top: 0.5rem !important; }
-.hero-cta-row { display: flex !important; flex-wrap: wrap !important; gap: 0.75rem !important; margin: 1.25rem 0 1.5rem !important; }
-.hero-btn-primary { background-color: var(--site-accent-page) !important; color: #ffffff !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
-.hero-btn-primary:hover { opacity: 0.9 !important; color: #ffffff !important; text-decoration: none !important; }
-.hero-btn-outline { background-color: transparent !important; color: var(--site-accent-page) !important; border: 1px solid var(--site-accent-page) !important; border-radius: 4px !important; padding: 0.4rem 0.9rem !important; font-weight: 500 !important; }
-.hero-btn-outline:hover { background-color: rgba(184, 127, 20, 0.08) !important; text-decoration: none !important; }
