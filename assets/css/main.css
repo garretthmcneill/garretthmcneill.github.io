@@ -333,6 +333,26 @@ input#bibsearch:focus,
   padding-bottom: 0.35rem !important;
   margin-top: 2rem !important;
 }
+
+/* Broader override for publications venue badges and year markers */
+.publications .abbr > *,
+.publications .abbr abbr,
+.publications .abbr .badge,
+.publications .badge {
+  background-color: var(--site-accent-page) !important;
+  color: #ffffff !important;
+}
+.publications h2,
+.publications h2.bibliography,
+.publications .year {
+  color: rgba(31, 111, 120, 0.55) !important;
+  font-weight: 600 !important;
+}
+html[data-theme="dark"] .publications h2,
+html[data-theme="dark"] .publications h2.bibliography,
+html[data-theme="dark"] .publications .year {
+  color: rgba(77, 182, 172, 0.6) !important;
+}
 footer,
 .site-footer {
   border-top: 2px solid var(--site-accent-site);
